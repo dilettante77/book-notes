@@ -2,7 +2,7 @@
 
 # Thinking in Systems: A Primer
 
-*A summary of the book by Donella H. Meadows \[Donella H. Meadows\]*
+*A summary of the book by Donella H. Meadows*
 
 Science · 21 December 2026 · 8 min read
 
@@ -91,7 +91,7 @@ Stay a learner, admit uncertainty, treat mistakes as information, and enjoy the 
 
 ---
 
-**Get *Thinking in Systems: A Primer* by Donella H. Meadows \[Donella H. Meadows\]:** [Amazon](https://www.amazon.com/dp/1603581480)
+**Get *Thinking in Systems: A Primer* by Donella H. Meadows:** [Amazon](https://www.amazon.com/dp/1603581480)
 
 An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.
 
