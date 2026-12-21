@@ -1,4 +1,4 @@
-<img src="../../covers/technology-strategy-patterns.jpg" align="right" width="150" alt="Cover of Technology Strategy Patterns">
+<img src="../../covers/technology-strategy-patterns.jpg" align="right" width="130" alt="Cover of Technology Strategy Patterns">
 
 # Technology Strategy Patterns
 
@@ -118,6 +118,8 @@ The book's 39 patterns — spanning analysis, world context, industry context, c
 
 ---
 
-An AI-written summary of *Technology Strategy Patterns* by Eben Hewitt — a reading of the book, not the book itself, and no substitute for it.
+**Get *Technology Strategy Patterns* by Eben Hewitt:** [Amazon](https://www.amazon.com/dp/1492040878) · [O'Reilly Media](https://www.oreilly.com/search/?q=Technology%20Strategy%20Patterns)
+
+An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.
 
 [← All summaries](../../)

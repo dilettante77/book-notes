@@ -30,7 +30,16 @@ a:hover{text-decoration-color:var(--accent)}
 .rail{display:none;font-family:var(--sans)}
 @media(min-width:62rem){.rail{display:block;position:sticky;top:2.5rem;max-height:calc(100vh - 5rem);
   overflow-y:auto;padding-right:.5rem;scrollbar-width:thin}}
-.rail img{width:9.5rem;border-radius:4px;box-shadow:var(--shadow);display:block;margin:0 0 1.25rem}
+.rail img{width:7.5rem;border-radius:4px;box-shadow:var(--shadow);display:block;margin:0 0 .5rem}
+.credit{font:.68rem/1.45 var(--sans);color:var(--faint);margin:0 0 1.25rem;max-width:9rem}
+.credit a{color:var(--faint)}
+.buy{display:block;margin:0 0 1.25rem;font:600 .82rem/1 var(--sans);letter-spacing:.03em;
+  color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:5px;
+  padding:.62rem .9rem;text-align:center}
+.buy:hover{background:var(--accent);color:var(--bg)}
+.rail .alt{font:.8rem/1.5 var(--sans);margin:-.85rem 0 1.4rem;text-align:center}
+.rail .alt a{color:var(--muted)}
+.disclaimer{font:.84rem/1.6 var(--sans);color:var(--faint);margin:0 0 .6rem}
 .rail .label{font:600 .7rem/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);
   margin:0 0 .6rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
 .rail dl{margin:0 0 1.5rem;font-size:.86rem;line-height:1.55}
