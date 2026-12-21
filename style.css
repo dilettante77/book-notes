@@ -116,7 +116,12 @@ p{margin:0 0 1.15rem;text-wrap:pretty}
 
 /* Appreciation. Quiet by default and quieter once clicked: it is a signal to
    the writer, not a score for the reader. */
-.react{margin:3.5rem 0 0}
+/* One of the two is shown: the rail is not displayed below 62rem, so the
+   flow copy carries the narrow screens and stands down on wide ones. */
+.react-flow{margin:3.5rem 0 0}
+.react-rail{margin:1.4rem 0 0;padding-top:1.25rem;border-top:1px solid var(--rule)}
+.react-rail .react-btn{width:100%;justify-content:center;padding:.55rem .8rem;font-size:.8rem}
+@media(min-width:62rem){.react-flow{display:none}}
 .react-btn{display:inline-flex;align-items:center;gap:.1rem;font:500 .85rem/1 var(--sans);
   color:var(--muted);background:var(--surface);border:1px solid var(--rule);
   border-radius:999px;padding:.6rem 1.1rem;cursor:pointer;transition:color .15s,border-color .15s}

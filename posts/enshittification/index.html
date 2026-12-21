@@ -37,6 +37,7 @@
     <dt>Length</dt><dd>16 min read</dd>
     </dl>
     <p class="label">Contents</p><ol class="toc"><li><a href="#part-1">The Anatomy of Enshittification</a></li><li><a href="#part-2">Why They Can Get Away With It</a></li><li><a href="#part-3">The Machinery of Extraction</a></li><li><a href="#part-4">Google and the Fall of Worker Power</a></li><li><a href="#part-5">Fighting Back</a></li><li><a href="#part-6">Toward a New Good Internet</a></li></ol>
+    <div class="react react-rail" data-slug="enshittification" data-api="https://book-notes-reactions.dilettante77.workers.dev" hidden><button type="button" class="react-btn"><span class="react-mark" aria-hidden="true">♥</span> <span class="react-label">Found this useful</span> <span class="react-n"></span></button></div>
     <nav class="back"><a href="../../">← All summaries</a><a href="../../feed.xml">RSS</a></nav>
     </aside>
     <article>
@@ -106,7 +107,7 @@
     <h3>Why this fight matters and how to join it</h3>
     <p>The internet is crucial for organizing against the climate emergency, genocide, inequality, and authoritarianism, so leaving it to enshittifiers is not an option. Doctorow disputes the reading of Audre Lorde&#39;s master&#39;s tools quote, arguing that those tools can dismantle and rebuild systems. He sees Trump&#39;s 2024 election as a triumph of enshittification in politics, reversing antitrust and labor progress, though US isolationism, trade wars, and crypto-driven instability (cryptocurrencies as vehicles for speculation, laundering, and scams) could push other countries to build their own tech tools, networks, and social media. The modern antitrust movement is grassroots rather than funded by big money. Law can make corporate sociopaths treat people as more than revenue sources, much as it stops lynching without forcing love. He gives permission to use enshittification loosely, because it pulls normies into deeper theory. The goal is a new good internet that combines technological self-determination with the simplicity that mass adoption needs.</p>
   </section>
-  <div class="react" data-slug="enshittification" data-api="https://book-notes-reactions.dilettante77.workers.dev" hidden><button type="button" class="react-btn"><span class="react-mark" aria-hidden="true">♥</span> <span class="react-label">Found this useful</span> <span class="react-n"></span></button></div><footer class="note"><p><strong>Get <em>Enshittification</em> by Cory Doctorow:</strong> <a href="https://www.amazon.com/dp/0374619336" rel="noopener nofollow">Amazon</a> · <a href="https://us.macmillan.com/search?q=Enshittification" rel="noopener nofollow">MCD</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
+  <div class="react react-flow" data-slug="enshittification" data-api="https://book-notes-reactions.dilettante77.workers.dev" hidden><button type="button" class="react-btn"><span class="react-mark" aria-hidden="true">♥</span> <span class="react-label">Found this useful</span> <span class="react-n"></span></button></div><footer class="note"><p><strong>Get <em>Enshittification</em> by Cory Doctorow:</strong> <a href="https://www.amazon.com/dp/0374619336" rel="noopener nofollow">Amazon</a> · <a href="https://us.macmillan.com/search?q=Enshittification" rel="noopener nofollow">MCD</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
   </article>
   </main>
   <script>(function(){
@@ -114,38 +115,69 @@
   function prog(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;
     bar.style.width=(m>0?(h.scrollTop||document.body.scrollTop)/m*100:0)+'%';}
   addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
+
   var links=[].slice.call(document.querySelectorAll('.toc a'));
-  if(!links.length||!window.IntersectionObserver)return;
+  var parts=[].slice.call(document.querySelectorAll('section.part'));
+  if(!links.length||!parts.length)return;
+  var rail=document.querySelector('.rail');
   var byId={};links.forEach(function(a){byId[a.getAttribute('href').slice(1)]=a;});
-  var seen={};
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(e){seen[e.target.id]=e.isIntersecting;});
-    var cur=null;
-    Object.keys(byId).forEach(function(id){if(seen[id]&&!cur)cur=id;});
-    links.forEach(function(a){a.classList.remove('on');});
-    if(cur&&byId[cur])byId[cur].classList.add('on');
-  },{rootMargin:'-10% 0px -70% 0px'});
-  document.querySelectorAll('section.part').forEach(function(s){io.observe(s);});
+
+  // The rail scrolls inside itself, so a long contents list can leave the
+  // current entry out of sight. Nudge only the rail, never the page.
+  function reveal(a){
+    if(!rail||rail.scrollHeight<=rail.clientHeight)return;
+    var r=rail.getBoundingClientRect(),b=a.getBoundingClientRect();
+    if(b.top<r.top+6)rail.scrollTop-=(r.top+6-b.top);
+    else if(b.bottom>r.bottom-6)rail.scrollTop+=(b.bottom-(r.bottom-6));
+  }
+
+  // The current section is the last one to have crossed the line, not
+  // whichever happens to intersect a band: that way there is always exactly
+  // one, including above the first heading and past the end of the last.
+  var cur=null;
+  function spy(){
+    var line=Math.min(140,innerHeight*0.25),id=parts[0].id;
+    for(var i=0;i<parts.length;i++){
+      if(parts[i].getBoundingClientRect().top<=line)id=parts[i].id;else break;
+    }
+    if(id===cur)return;
+    cur=id;
+    links.forEach(function(a){a.classList.remove('on');a.removeAttribute('aria-current');});
+    var a=byId[id];
+    if(a){a.classList.add('on');a.setAttribute('aria-current','true');reveal(a);}
+  }
+  var tick=false;
+  function onScroll(){if(tick)return;tick=true;requestAnimationFrame(function(){tick=false;spy();});}
+  addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);spy();
 })();</script>
   <script>(function(){
-  var el=document.querySelector('.react'); if(!el) return;
-  var api=el.getAttribute('data-api'), slug=el.getAttribute('data-slug');
-  var btn=el.querySelector('.react-btn'), n=el.querySelector('.react-n');
-  var key='react:'+slug, done=false;
-  try{ done=localStorage.getItem(key)==='1'; }catch(e){}
-  function paint(c){ n.textContent=c>0?String(c):''; if(done){ btn.disabled=true; el.classList.add('done'); } }
+  var els=[].slice.call(document.querySelectorAll('.react'));
+  if(!els.length)return;
+  var first=els[0];
+  var api=first.getAttribute('data-api'),slug=first.getAttribute('data-slug');
+  var key='react:'+slug,done=false;
+  try{done=localStorage.getItem(key)==='1';}catch(e){}
+  function paint(c){
+    els.forEach(function(el){
+      el.hidden=false;
+      el.querySelector('.react-n').textContent=c>0?String(c):'';
+      if(done){el.classList.add('done');el.querySelector('.react-btn').disabled=true;}
+    });
+  }
   fetch(api+'/counts?slugs='+encodeURIComponent(slug))
-    .then(function(r){ return r.ok?r.json():null; })
-    .then(function(d){ if(!d) return; el.hidden=false; paint((d.counts||{})[slug]||0); })
+    .then(function(r){return r.ok?r.json():null;})
+    .then(function(d){if(d)paint((d.counts||{})[slug]||0);})
     .catch(function(){});
-  btn.addEventListener('click',function(){
-    if(done) return;
-    done=true; btn.disabled=true; el.classList.add('done');
-    try{ localStorage.setItem(key,'1'); }catch(e){}
-    fetch(api+'/react',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({slug:slug})})
-      .then(function(r){ return r.ok?r.json():null; })
-      .then(function(d){ if(d&&typeof d.count==='number'){ paint(d.count); } })
-      .catch(function(){});
+  els.forEach(function(el){
+    el.querySelector('.react-btn').addEventListener('click',function(){
+      if(done)return;
+      done=true;paint(0);
+      try{localStorage.setItem(key,'1');}catch(e){}
+      fetch(api+'/react',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({slug:slug})})
+        .then(function(r){return r.ok?r.json():null;})
+        .then(function(d){if(d&&typeof d.count==='number')paint(d.count);})
+        .catch(function(){});
+    });
   });
 })();</script>
 </body>
