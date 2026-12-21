@@ -1,83 +1,164 @@
+<img src="../../covers/ungrounding.jpg" align="right" width="130" alt="Cover of Ungrounding">
+
 # Ungrounding
 
 *A summary of the book by Eyal Weizman*
 
-21 December 2026 · 6 min read
+21 December 2026 · 17 min read
 
-> Eyal Weizman argues that the destruction of Gaza is not only a matter of killing people but of annihilating the ground they live on, and he follows that logic from a ploughed ditch in 1950 to the bulldozed landscape of 2023–25. The book treats land, soil and rubble as evidence, and asks what it means to build anew on cleared earth.
+> From the plough line of 1950 to the bulldozers of 2023–25, Eyal Weizman traces how Israel has tried to erase Palestinian life by destroying the very ground it stands on, from buildings down to the soil.
 
 ## Key ideas
 
-1. 'Ungrounding' names violence directed at a society's place itself, wiping out buildings, fields, soil and memory so that something new can be imposed on a blank surface.
-2. Gaza's shape and Israel's frontier settlements both trace back to a single ploughed line of 1949–50, drawn across land from which Palestinian villages had been erased.
-3. Gaza's sands, clays, ridges and aquifers shaped how Palestinians lived and resisted, pushing them from the surface into the subsoil.
-4. Since October 2023, demolition, buffer zones, militarised corridors and the engineered collapse of food and water have reduced most of the Strip to a zone of military control.
-5. Weizman reads Article II(c) of the Genocide Convention as covering the destruction of cities, farmland, infrastructure and soil, and he finds precedents in Guatemala and Namibia.
-6. Forensic Architecture's 'engaged objectivity' sides with those exposed to state violence and uses spatial and audiovisual analysis to produce evidence for courts and inquiries.
-7. Both the Trump-era 'Riviera' vision and the Egyptian-backed plan risk carrying the violence forward by building on ground Israel has already cleared and fenced.
-8. Faint traces of erased places survive in aerial photographs, memory and testimony, and they can anchor claims to return.
+1. Ungrounding is violence aimed at a society's place itself. It destroys buildings, fields, soil and memory to produce a blank slate (tabula rasa) on which a new order can be built.
+2. Gaza's borders began with a ploughed ditch. The 1949–50 'plough line' created both the Gaza Strip, a concentration area for refugees, and the Israeli Envelope, a frontier of settlements that grew on erased Palestinian villages such as al-Ma'in.
+3. Gaza's geology (sand, sandstone ridges, clay layers, aquifers, Wadi Gaza) shaped its history. Palestinians turned from the surface to the subsoil, using well-digging skills to build tunnels for smuggling, shelter and armed resistance.
+4. Since October 2023, Israel has flattened Gaza with bulldozers, bombs and controlled demolitions. It has carved militarised corridors, expanded a buffer zone to cover more than 80% of the Strip, and destroyed farms, boats, hospitals and water systems.
+5. Starvation was engineered. Agriculture and fishing were destroyed, aid systems dismantled, and a deadly militarised food-distribution scheme put in their place, breaking communal bonds as well as bodies.
+6. Under the Genocide Convention, Article II(c) (conditions of life calculated to bring about a group's destruction) lets the destruction of cities, soil and infrastructure serve as evidence of genocide. Weizman links this to Guatemala and Namibia.
+7. Forensic Architecture's method of 'engaged objectivity' (spatial analysis, 3D models, audio and video triangulation, situated testimony) takes the side of those exposed to state violence and has produced evidence for the ICJ case and other inquiries.
+8. Reconstruction plans, including Trump's 'Riviera' and even the Egyptian-backed plan, risk continuing the genocide by building on the cleared ground and the security corridors Israel has already imposed.
+9. Faint traces of the erased ground remain. Aerial photographs, memory and testimony can show how the 1948 expulsions connect to the present, and they serve as anchors for return.
 
-## What it means to destroy a place
+## Ground, Violence and Method
 
-### A concept built on a ditch
+### The plough line and the idea of ungrounding
 
-Weizman coins 'ungrounding' for violence that targets a society's physical foundations, from its built structures down to its soil, in order to leave a tabula rasa. He introduces it through the 1950 ploughing of a boundary ditch, which gave Gaza its outline and fixed the frontier of what became Israel's 'Envelope'. The line was not an international border. It confined refugees on one side and opened a settlement zone on the other, and cultivation then covered over what remained of the villages beneath.
+In August 1950 a Caterpillar D6 tractor ploughed a ditch that became the boundary of the Gaza Strip and of the Israeli 'Gaza Envelope'. Israeli and Egyptian troops and UN observers oversaw the work. Palestinian farmers watching were taunted by soldiers to 'take a photograph because you will not see it again.' Nirim kibbutz was then built on the ruins of the Palestinian village al-Ma'in, and cultivation erased its traces a second time.
 
-### Why the ground matters
+Weizman uses this scene to introduce 'ungrounding': a violence that destroys a society's place and every trace of its existence, from buildings down to the soil, leaving a blank slate. The plough line was not an international border. It made the Strip a concentration area for about 200,000 refugees and the Envelope a frontier zone for their confinement. The book follows the same logic from 1948 to the bulldozed Gaza of 2023–25, where heaps of artificial rubble and pulverised ground turn the surface into a loose, gelatinous medium that swallows people.
 
-Gaza's ground is a meeting of coastal sand and clay washed down from the hills, with sandstone ridges parallel to the sea, layered aquifers and the seasonal Wadi Gaza. These features organised farming, ownership and trade, and they also fed colonial mapping that treated the area south of the wadi as desert or emptiness. In 2023 that same wadi became a line that Palestinians were ordered to cross southward and were shot for recrossing. Weizman sees the book's structure as a descent through these layers and a return upward to the shattered surface.
+### A landscape of sand, clay and wadi
 
-## From erased villages to the tunnel landscape
+Gaza's ground is where sand from the sea meets clay from the mountains. Three sandstone (kurkar) ridges run parallel to the coast, and the third carried al-Ma'in and later the first line of kibbutzim. Beneath lie aquifers, alternating layers of sand, sandstone and clay, archaeological sites and manmade structures. Water lies shallow in coastal wells (the mawasi system) and deep, over 90 metres, in the east around Beit Hanoun and al-Ma'in.
 
-### Dispossession as settlement design
+The seasonal stream Wadi Gaza organised farming, land ownership and trade for millennia. European travellers saw it as the edge of the desert and the threshold of the Holy Land, which fed Zionist mapping. The 200mm rainfall (aridity) line runs near it. In October 2023 Palestinians were ordered south of the wadi, into areas historically mapped as desert or empty 'white' space, and anyone trying to return north was shot. The stream became what Weizman calls the guillotine of the genocide.
 
-The 1948 expulsions, which uprooted some 750,000 Palestinians, included the clearing of Bedouin communities in the Naqab into the coastal enclave. Weizman ties this to a Zionist tradition of 'transfer' and to figures who linked soil science with colonisation. Frontier kibbutzim were planned as armed 'hedgehogs' that also intercepted returning refugees, and national planning, fertilisers and water engineering transformed the old agricultural heartland. Upstream settlements sent waste down Wadi Gaza, turning it into a toxic channel. The village of al-Ma'in, reconstructed from air photographs and Salman Abu Sitta's memory, stands for all of this.
+### How the book is built and how Forensic Architecture works
 
-### Going underground
+The book has three parts: Soil (the British Mandate to the late 1950s), Subsoil (1967 to October 2023) and Ungrounding (since 2023). It moves down through the layers of Gaza's ground and then up into the destruction of the surface.
 
-Tunnels, in Weizman's account, are less a single 'metro' than a way of moving unseen that responds to what lies beneath. Skills from well-digging transferred directly, and stable clay layers made digging feasible. After 1967 militants studied foreign guerrilla tunnel practice, and Israeli counter-insurgency answered with roads cut through camps and settlements wedged across the Strip. Along the Egyptian border, tunnelling grew from smuggling into a taxed economy that supplied most of Gaza's imports until Egypt destroyed much of it after 2013. Weizman stresses that the network is decentralised, has no master map, and was repeatedly misjudged by Israeli intelligence.
+Weizman founded Forensic Architecture (FA), which uses architectural knowledge and technology to investigate state violence. Its methods include 3D reconstruction, crowdsourced media, audio analysis and 'situated testimony', in which witnesses of extreme violence interact with digital models of a crime scene and recover repressed detail. Its guiding principle is 'engaged objectivity': taking the side of those exposed to state violence, not the state, and working with affected communities.
 
-## The war on Gaza's surface and survival
+FA produced over a thousand pages of reports for South Africa's ICJ case. Al-Haq, a Palestinian human rights group, was designated a terrorist organisation by Israel in 2021 and raided in 2022. Weizman invokes Lyotard: genocide denial is like an earthquake that destroys both the landscape and the instruments built to measure it.
 
-### From 7 October to the doctrine of annihilation
+## Soil: Al-Ma'in, the Nakba and the Envelope
 
-Hamas's breach of the barrier collapsed a system whose parts depended on one another. Israel's response drew on a doctrine of deliberately disproportionate retaliation against civilian infrastructure, supported by automated target generation and a claim that any building might hide a tunnel. Evacuation orders then divided the Strip into a forbidden north and a crowded south, using humanitarian language to enable displacement.
+### Al-Ma'in: a village reconstructed from memory
 
-### Demolition, corridors and contamination
+Ma'in Abu Sitta was a Bedouin village on the third sandstone ridge. Its farming was organised radially around a central crossroads, with wells, orchards and fields of wheat and barley, and the family had introduced mechanisation with a diesel pump. British RAF aerial photographs from January 1945 show the village in full cultivation. Zionist militias later used such images in 1948.
 
-Bulldozers, drones and controlled explosions flattened neighbourhoods, farmland and archaeological sites. Corridors cut across the territory and a widening buffer zone eventually covered over four-fifths of it, leaving Palestinians confined to a small coastal remainder. Forensic Architecture counted hundreds of thousands of damaged or destroyed structures and tens of millions of tons of rubble. The dust of crushed homes settles as a new, toxic topsoil, and attempts to flood tunnels with seawater threatened the freshwater aquifer. Attacks on hospitals, including the al-Ahli blast, show the same disregard for the conditions of survival.
+On 13–14 May 1948 Haganah forces occupied and destroyed the village. Eight columns of smoke rose from blown-up buildings and burning tents, and the family fled through a gap in a cactus fence into Wadi al-Ma'in. Salman Abu Sitta, then ten years old, became a leading chronicler of the Nakba and an advocate of the right of return. He described the past as 'frozen in my mind' and said it 'became my present forever.' With Forensic Architecture he built a digital reconstruction of the village, and the 'situated testimony' method helped him recover further detail of that night.
 
-### Hunger by design
+### Ethnic cleansing, transfer and soil science
 
-Weizman argues that famine was planned rather than incidental. Farmland, livestock and fishing were wrecked, water and fuel were restricted, and food was cut off entirely in March 2025. The UN relief system was replaced by militarised distribution compounds where people were shot, which survivors called death arenas. Weizman considers famine genocidal partly because it breaks communal ties and leaves isolated individuals competing for food, and he cites an armed gang backed by Israel as one way chaos around aid was deepened.
+The Nakba of 1947–48 expelled about 750,000 Palestinians, and Plan Dalet instructed forces to capture, clear and destroy villages. In the Naqab (Negev), Israeli forces cleansed over 200,000 people from 247 localities into the coastal enclave that became the Gaza Strip, including the Abu Sitta lands around Wadi Gaza.
 
-## Evidence, law and comparison
+Yosef Weitz, called 'Father of the Forests' and 'Architect of Transfer', pushed for expelling Bedouins from the Negev. He saw loess soil as key to Jewish settlement and tied soil science to colonisation. Transfer was a long-standing idea in Zionist thought.
 
-### Forensic Architecture's way of working
+The 1949 armistice line was marked by a ploughed ditch, and settlements expanded into the buffer zone by cultivating land and erasing villages. Kibbutz Nirim was founded on Abu Sitta land in 1949; its settlers used the family's concrete 'White House' as a base and harvested their fields. The architect Shmuel Mestechkin, a Bauhaus graduate, gave it a defensible pentagon plan, combining Marxism and settler colonialism on ethnically cleansed land.
 
-Weizman founded Forensic Architecture to apply architectural and digital skills to investigating state violence. It combines 3D models, crowdsourced footage, audio and video analysis and 'situated testimony', in which witnesses revisit modelled scenes to recover forgotten detail. Its stance, 'engaged objectivity', openly sides with affected communities. The group contributed extensive reports to South Africa's ICJ case, challenged Israeli images and claims shown there, built a digital map of verified incidents, and investigated individual cases such as the killing of the child Hind Rajab.
+### Hedgehogs, the Sharon Plan and a poisoned wadi
 
-### Reading the Genocide Convention spatially
+The 1951 Sharon Plan remade Palestine into an Israeli landscape. More than 200 settlements and 30 new towns were built on expropriated Arab land, with the densest concentration around Gaza. Military doctrine treated frontier settlements as 'hedgehogs': armed outposts that guarded the border, intercepted Palestinians trying to return, and mined the roads. More than 2,000 returnees were killed between 1948 and 1956.
 
-The Convention's definition is narrow, shaped by objections from colonial and segregationist powers that excluded cultural genocide and forced transfer. Weizman nevertheless finds in Article II(c) a way to treat the destruction of cities, farms, water systems and soil as evidence of intent. He notes that architecture's ambition to improve conditions of life was perverted by Nazi designers of camps, and that Lemkin's concept grew from centuries of colonial displacement and starvation.
+The frontier was also a violent place for Palestinians in other ways. In August 1949 Israeli soldiers abducted, gang-raped and murdered an unnamed Palestinian girl near the old Nirim outpost, and the court-martial records show light sentences.
 
-### Guatemala and Namibia
+A 'Green Revolution' of Dead Sea fertilisers, the National Water Carrier and industrial monoculture turned Palestine's old breadbasket into Israel's main farming zone. Settlements controlled the upstream water and sent nitrates and waste down Wadi Gaza, turning it into a toxic channel into the Strip.
 
-In Guatemala, the Ixil Maya case treated burned villages and forests as proof, and the strategy of wrecking the environment to defeat guerrillas was held genocidal. In Namibia, German forces destroyed wells and drove Ovaherero and Nama people into the desert. Weizman draws parallels with Gaza, and Namibian and Ovaherero and Nama voices have backed South Africa's case. He also describes a dual strategy in which annihilation is proclaimed openly while the evidence is denied.
+## Subsoil: Tunnels and Resistance, 1967–2023
 
-## After the destruction: rebuilding and return
+### From wells to tunnels
 
-### Reconstruction as a continuation
+Weizman presents tunnels not as a single 'metro' but as an operating principle: a way of moving unseen that responds to the buried landscape. Palestinians turned to the subsoil for survival and resistance, and well-digging skills carried straight over to tunnel construction. Clay layers at roughly 20, 40 and 60 metres are stable and largely self-supporting when dry, so tunnellers exploit them.
 
-Weizman reads plans for the 'day after' as extensions of ungrounding, since the cleared surface makes recolonisation possible. Israeli officials spoke of a real-estate opportunity, and Trump proposed American ownership and a 'Riviera'. The Egyptian-backed alternative was welcomed in Europe, but Forensic Architecture found that it accepted Israel's buffer zone and corridors, which would yield a controlled, submissive territory. Weizman warns of fenced development sites, imported labour and Palestinians held in camps.
+After 1967 resistance fighters such as Ghassan Kanafani and Muhammad al-Aswad developed guerrilla tactics. Al-Aswad, an architecture student, built hidden passages inside refugee camps. He trained in China in 1970 and studied Vietnamese and Chinese tunnel warfare. In 1971 Ariel Sharon answered with a counter-insurgency that bulldozed wide roads through the camps, destroyed 6,000 homes and displaced 38,000 people. His 'five-fingers plan' used settlements and bases as wedges that cut Gaza into controlled zones, and by 2005 twenty-one settlements held about 40% of the territory.
 
-### Alternatives and ceasefire lines
+### Rafah and the tunnel economy
 
-Palestinian planners proposed 'Gaza Phoenix', which would rebuild home by home on existing social and spatial relations and link Palestinian cities. Weizman argues that Gaza should be reconnected with its region rather than remain a 'Strip'. The January 2025 ceasefire showed return as walking back across Wadi Gaza to ruins, and its repeated breaches coincided with similar bulldozing in West Bank camps. After the October 2025 ceasefire Israel held a 'Yellow Line' that left it controlling more than half the territory, and Weizman cautions that such temporary lines tend to harden into lethal sieges.
+The 1982 Camp David arrangements created the Philadelphi Corridor, a 12 km border fence between Gaza and Egypt. It required 600 demolitions and split the city of Rafah. Within days the first cross-border tunnels appeared, at first shallow, up to 60 m long. Later tunnels reached 10–12 m deep, with concrete reinforcement, ventilation, branching routes, cutters, pulleys and intercoms. Diggers navigated between shafts with sound signals and metal probes, while Israel relied on geophones to detect them.
 
-### Traces that remain
+Family and tribal trust underpinned the networks, notably the Abu Samhadana family of the al-Tarabin tribe. During the Second Intifada, tunnels became tactical weapons, and explosive tunnels destroyed Israeli outposts. Israel demolished 1,800 Rafah homes between 2000 and 2004 and widened the buffer zone to 400 m. After the 2007 blockade tunnels became Gaza's lifeline. By 2008 Hamas ran a 'Ministry of Underground Crossings' that taxed goods and registered about 1,400 tunnels. Hundreds of diggers died in collapses, electrocution and suffocation, and were called 'martyrs of preparation'. From 2010 to 2014, 80% of imports came through tunnels, until Egypt's army after the 2013 coup destroyed 1,532 of them and razed all buildings within 500 m of the border.
 
-The book closes on the Abu Sitta family comparing 1945 aerial images with the 2024 routes of Israeli armour, which began exactly where al-Ma'in once stood. For Weizman this links the 1948 expulsion to the present destruction. Faint marks of erased places can be read through photographs, memory and testimony, and they serve as anchors for return.
+### Tunnel wars and the Israeli response
+
+Israel fought several 'tunnel wars'. In 2008–09 it bombed tunnels and invaded, killing 1,400 Palestinians and damaging 25,000 buildings, but the tunnels were quickly repaired. In 2014 Hamas fighters crossed into Israel through tunnels. During a capture incident Israel invoked the Hannibal Directive (force to prevent a soldier's abduction), which caused 135 civilian deaths in Rafah, a case FA and Amnesty reconstructed.
+
+After 2014, reconstruction gave cover for new digging, and sand from tunnels was recycled into concrete. In 2016 Israel founded a Technological Laboratory for Locating Tunnels, combining soil analysis, surveillance and a 3D system called 'Alchemist'. Estimates of tunnel length rose from 400–500 km to more than 700 km, called 'Metro' by Israel and 'spiderweb' by Palestinians. Weizman stresses that the network is decentralised, grew organically and has no single map. Israel's 2021 attempt to turn tunnels into a death trap failed because of faulty intelligence and Hamas deception. Israeli urban warfare, meanwhile, borrowed the language of Deleuze and Debord for tactics like 'walking through walls'.
+
+### 7 October 2023 and the doctrine of annihilation
+
+On 7 October 2023 Hamas broke through the Envelope by attacking several interdependent elements of the barrier system at once, and the system collapsed. The Hannibal Directive was applied, ordering the killing of captives to prevent abduction, and Israeli fire caused civilian casualties.
+
+Israel's response drew on the Dahiya Doctrine of disproportionate retaliation against civilian infrastructure, which escalated into a campaign with stated intent to annihilate Gaza. The AI targeting system 'Habsora' ('The Gospel') industrialised the process by automatically marking civilian buildings as targets. Israel's claim that any building could have tunnel access justified widespread bombing, and legal advisers approved strikes expected to kill hundreds of civilians, citing 'human shields'. On 13 October evacuation orders divided Gaza into a forbidden north and a concentration area in the south, using humanitarian warnings to enable ethnic cleansing.
+
+## Ungrounding: Gaza Since October 2023
+
+### Hospitals, bulldozers and a poisoned aquifer
+
+The ground invasion used D9 bulldozers to carve new routes, destroy archaeological sites such as Anthedon, and pile rubble into military earthworks above ancient remains. Hospitals were systematically attacked, and health workers were killed in large numbers. Al-Shifa was raided twice, its courtyard ungrounded and graves desecrated. On 17 October 2023 a blast at al-Ahli Hospital killed hundreds. Israel blamed a Palestinian rocket, but FA's video triangulation and audio analysis undermined that claim.
+
+Pumping seawater into the tunnels ('Project Atlantis') failed militarily but threatened to damage Gaza's freshwater aquifer permanently, like salting the earth. Destruction produces a toxic mix of crushed concrete, plaster, plastic, glass and sand. Palestinians breathe the dust of their own homes, and it settles as a new topsoil. In a testimony a displaced husband described soldiers carving the Star of David into his back, the same colonial marking that bulldozers later scratched into pulverised ground.
+
+### Corridors, buffer zones and the machinery of demolition
+
+By summer 2025 Israel had cut five militarised corridors across Gaza, including Netzarim, Morag and Philadelphi, bisecting the Strip and preparing it for both military occupation and civilian settlement. The Netzarim Corridor grew to 35 km², about 10% of Gaza, and swallowed universities, hospitals, parks and farmland. The buffer zone expanded from a few hundred metres to 3 km deep, and by July 2025 about 82% of the territory was a 'zone of military activity', with Palestinians pressed into three coastal concentration areas amounting to 18% of the Strip.
+
+A bulldozer operator described demolition as an 'acquired art' meant to ensure that 'all they will find is sand.' Settler-movement contractors saw it as holy war. Buildings over five storeys were brought down by drones that first punched a hole and then placed heavy charges on the columns, and taller towers were struck by jets near their foundations. FA's mapping counted 786,000 destroyed or damaged structures and 60 million tons of rubble. Israeli forces also used captives as human shields (shawish) to search booby-trapped tunnels.
+
+### Engineered famine
+
+Starvation was designed. By April 2025 over 80% of farmland was destroyed, along with most livestock (96% of cattle, 95% of sheep and goats, 99% of poultry). The fishing economy was wrecked by sinking boats and bombing ports. A desalination plant was struck, and fuel restrictions weaponised thirst. On 2 March 2025 Israel stopped all food entering. Alex de Waal called the famine 'minutely engineered, closely monitored, precisely designed.'
+
+By April 2024 northern Gaza had about 245 calories per person per day. Flour cost 1,800 shekels per 25 kg, and people scavenged for wild plants. FA recorded hundreds of attacks on aid: tanks firing on people waiting for aid, strikes on warehouses and bakeries, assassinations of aid personnel. The Palestinian police unit Sahm was attacked when it tried to protect convoys, while a gang led by Yasser Abu Shabab was armed by Israel and used to increase chaos. Weizman argues that famine is genocidal because it breaks communal bonds and reduces society to isolated individuals searching for food.
+
+### Death arenas and the 'humanitarian' city
+
+After dismantling the existing UN relief system, Israel offered a militarised alternative: fortified compounds near the Egyptian border run by the GHF, with sniper positions, remote-controlled guns, corridors and planned biometric gates. Stations stayed open about 23 minutes, starving people who strayed from the routes were shot, and closure was announced with live fire. Survivors called it a 'death arena.' In July 2025 Netanyahu ordered a 'humanitarian city' along the Egyptian border with GHF stations as the only source of food, a step to push Palestinians out of Palestine.
+
+Other episodes show the same pattern. On 23 March 2025 Israeli forces killed 15 aid workers near Tel al-Sultan and buried them under an earth mound, and FA's audio analysis found 844 gunshots. The site later became a food compound. The Al-Mawasi dunes, declared a 'humanitarian zone', had no adequate shelter, water or sanitation. The ICJ ordered a halt to the Rafah offensive on 24 May 2024, yet two days later Israeli bombing of the Kuwaiti Peace tent camp killed 45.
+
+## Law, Intent and Comparative Genocides
+
+### The ICJ case and the limits of the Genocide Convention
+
+South Africa filed a genocide case at the ICJ, citing statements by Israeli leaders and the systematic destruction of life-sustaining infrastructure. Hearings in January 2024 pitted South Africa's emphasis on apartheid and blockade against Israel's claim of self-defence. FA debunked Israeli images shown at the Court, such as a supposed fighter inside hospital grounds.
+
+The 1948 Convention defines genocide narrowly, as 'intent to destroy a group in whole or in part, as such.' Objections from settler-colonial states, the USSR and segregationist US senators left out cultural genocide, forced transfer and political groups. Still, Article II(c) bans 'deliberately inflicting on the group conditions of life calculated to bring about its physical destruction.' Weizman argues this covers destroying cities, hospitals, farms, water infrastructure and soil itself, and that destroying cultural sites and forcing people out can serve as evidence of intent. He also notes that modern architecture's aim of improving 'conditions of life' was inverted by Nazi architects like Ernst Neufert and Fritz Ertl, who designed or standardised camps including Auschwitz.
+
+### Guatemala, Namibia and the logic of settler space
+
+Raphael Lemkin's idea of genocide grew out of five centuries of colonisation: displacement onto reservations, starvation and disease destroyed Indigenous peoples. The Nazi notion of Lebensraum (living space) required a Todesraum (death space) for others, which meant destroying the soil that sustained them.
+
+In Guatemala, the Ixil Maya case used burned villages and forests as proof, mapping lost settlements through fruit trees and stone foundations. General Ríos Montt's strategy to 'drain the sea to kill the fish' (wrecking the environment to eliminate guerrillas) was held genocidal, and Weizman sees parallels with Gaza. In Namibia, German forces in 1904–08 drove Ovaherero and Nama people into the Kalahari, destroyed wells and ran concentration camps. Namibia's president rebuked Germany in January 2024 for backing Israel at the ICJ, and Ovaherero and Nama leaders supported South Africa's case.
+
+### Cartographies, children and the strategy of denial
+
+FA built 'A Cartography of Genocide', a digital map of thousands of verified incidents showing patterns of destruction across health care, agriculture, housing and aid. Its analysis found that 75% of schools and 80% of universities, government buildings and cultural sites were destroyed within a year.
+
+It also investigated individual killings. A car carrying Hind Rajab, a young child, and her family was hit with 335 bullets on 29 January 2024. Audio, satellite imagery and trajectory analysis showed the tank crew could see it held children. FA also documented Israel's herbicide use that killed olive trees and its seawater flooding of tunnels, and found recycled footage in Israeli 3D propaganda about tunnels under al-Shifa.
+
+Weizman describes a dual strategy. Annihilation is displayed openly, in leaflets and politicians' calls for a new Nakba, while the evidence is denied. The Nakba itself is held up as a threat of future expulsion.
+
+## The Day After: Reconstruction, Return and Traces
+
+### Reconstruction as continuation
+
+Each wave of destruction was also an act of design for the 'day after'. Ungrounding makes a blank slate for recolonisation, and Finance Minister Smotrich called Gaza a 'real-estate bonanza.' In February 2025 Trump said the US would 'take ownership' of Gaza and build a 'Riviera of the Middle East', justifying the evacuation by pointing to the destruction. An Israeli-linked initiative, GREAT, proposed beachside resorts and AI-run cities under US trusteeship.
+
+Egypt, Saudi Arabia, Jordan and the UAE offered an alternative reconstruction plan in March 2025, and European states welcomed it. But FA found that the Egyptian plan adopted Israel's buffer zone and security corridors, which would produce a submissive territory. Weizman reads reconstruction as pacification in the colonial tradition, and Lemkin held that genocide includes imposing the oppressor's design on a destroyed national pattern. He warns of fenced development sites under Israeli control, imported labour and Palestinians concentrated in camps.
+
+### Gaza Phoenix and the case against the Strip
+
+Against this, Palestinian planners proposed 'Gaza Phoenix', a plan rooted in social and spatial relations. It would rebuild home by home, re-inscribe the surface, and include a large tunnel linking all Palestinian cities. Weizman argues that any design confining refugees within imposed borders makes spatial violence permanent. Gaza should not remain a 'Strip' but be returned to its region.
+
+The ceasefire of January 2025 showed what return looks like. Hundreds of thousands of Palestinians walked north across Wadi Gaza to find only ruins, an echo of the Nakba. Israel broke the truce repeatedly, killing over 100 people in the buffer zone within months, and bulldozers began carving grids through the Jenin and Tulkarm camps in the West Bank, spreading the same techniques.
+
+### Coda: reading traces and the Yellow Line
+
+In autumn 2024 Nour and Salman Abu Sitta compared 1945 RAF aerial images with the paths of Israeli armour entering Gaza. The researcher Samaneh noticed that the 2024 routes began in fields near kibbutzim Nirim and Nir Oz, exactly where al-Ma'in's centre had stood in 1945. The paths led to a small military outpost, the home of Salman's uncle and the only structure left of the village, later a 'White House Gallery'. The armour's route from al-Ma'in to Khan Younis crosses space and time, linking the 1948 expulsion to the present genocide.
+
+Weizman argues that faint traces survive: close reading of the ground through memory, photographs and testimony can reveal what was erased, and these traces anchor return. A final update covers the October 2025 ceasefire. Israel withdrew behind a 'Yellow Line' 2–4 km inside Gaza but held over half the territory, with outposts on the second sandstone ridge, continued killings, and bulldozers removing signs of habitation. Weizman warns that temporary ceasefire lines tend to harden into lethal sieges, as the Green Line once did, and that settlers hope to turn the outposts into settlements.
 
 ---
 

@@ -4,105 +4,125 @@
 
 *A summary of the book by Chris Miller*
 
-Business & Economics · 21 December 2026 · 8 min read
+Business & Economics · 21 December 2026 · 13 min read
 
-> Silicon chips, each smaller than a fingernail, now shape who prospers economically, who prevails militarily, and who leads in artificial intelligence. That makes them one of the most fiercely contested objects in world politics.
+> The tiny silicon chip — smaller than a fingernail — has become the most strategically contested object on Earth, determining which nations dominate the economy, the battlefield, and the future of artificial intelligence.
 
 ## Key ideas
 
-1. Since the transistor appeared in 1947, ever more switches have been squeezed onto slivers of silicon, and that compression has changed nearly every area of modern life.
-2. The expectation that chip density would double about every two years worked as a target the whole industry organised its investment around, which helped make it come true.
-3. American planners used chip-guided weapons to offset Soviet advantages in numbers, and the 1991 Gulf War seemed to confirm the approach.
-4. Government-backed Japanese and then Korean producers challenged American chipmakers in memory chips, while Intel recovered by concentrating on microprocessors.
-5. Separating chip design from fabrication, a move pioneered by TSMC, enabled a generation of design-only firms and gathered the most advanced manufacturing in Taiwan.
-6. A single Dutch company builds the extreme ultraviolet lithography machines needed for the most advanced chips, which makes it a chokepoint in the global supply chain.
-7. China spends heavily to build its own chip sector but remains years behind, held back by export controls and by how hard chipmaking is.
-8. Cutting off a rival's access to chip supply chains, as the US did with Huawei, proved a sharper geopolitical tool than tariffs.
-9. Because so much advanced manufacturing sits in Taiwan, a conflict there would damage the world economy and military supply lines for years.
+1. The transistor, invented at Bell Labs in 1947, launched a revolution that compressed billions of switches onto a fingernail-sized sliver of silicon, reshaping every domain of modern life.
+2. Moore's Law — the observation that transistor density doubles roughly every two years — was both a prediction and a self-fulfilling prophecy that drove decades of competitive investment.
+3. The U.S. military's 'offset strategy' used chip-powered precision weapons to neutralize Soviet numerical superiority, a doctrine vindicated spectacularly in the 1991 Gulf War.
+4. Japan's government-backed semiconductor industry nearly destroyed American chipmakers in the 1980s, but overinvestment, Korean competition, and Intel's pivot to microprocessors reversed the tide.
+5. TSMC's invention of the pure-play foundry model in 1987 separated chip design from manufacturing, unleashing a wave of fabless innovation and concentrating the world's most advanced fabrication in Taiwan.
+6. ASML's EUV lithography machine — the most complex manufacturing tool ever built — became a global chokepoint: only one company makes it, and access to it determines who can produce leading-edge chips.
+7. China imports more chips than oil and has spent tens of billions trying to build a domestic industry, but export controls, IP theft prosecutions, and the technological complexity of chipmaking keep it years behind.
+8. U.S. restrictions on Huawei and other Chinese tech firms demonstrated that controlling semiconductor supply chains is a more powerful geopolitical weapon than tariffs or sanctions on conventional goods.
+9. Taiwan's dominance in advanced chip fabrication means a war or blockade in the Taiwan Strait would devastate the global economy and military supply chains in ways that would take years to repair.
 
-## How a Tiny Switch Became a Strategic Asset
+## Birth of the Chip: From Vacuum Tubes to Silicon
 
-### From fragile tubes to printed circuits
+### The transistor solves a wartime problem
 
-Early electronics relied on vacuum tubes, which were bulky and prone to failure. The transistor, developed at Bell Labs in 1947, replaced them with a small solid-state switch. Its inventors thought of modest uses, such as better hearing aids, and did not foresee that billions of such switches would one day sit on a single chip.
+World War II was won partly by industrial output — steel, aluminum, and weaponry — but the vacuum tubes that powered early computers and radar were large, fragile, and unreliable. Engineers at Bell Labs, led by William Shockley and built by Walter Brattain and John Bardeen, created the transistor in 1947: a tiny solid-state switch that controlled electrical current without hot, breakable filaments. Shockley initially imagined it as a better hearing aid. Nobody foresaw that stacking billions of these switches on a chip no bigger than a thumbnail would one day run the entire global economy.
 
-In 1958 Jack Kilby at Texas Instruments and Bob Noyce at Fairchild separately worked out how to put multiple components on one piece of semiconductor. Kilby's was an early experiment; Noyce's flat design, built on Jean Hoerni's planar process, could be mass-produced, and that practical edge counts for a great deal in this industry. Photolithography, which uses light and a patterned mask to transfer circuits onto silicon, made large-scale production possible. Even so, reliable yields depended on pure materials, tightly controlled conditions and endless iterative tuning, the kind of work Morris Chang did at Texas Instruments.
+### The integrated circuit: two inventors, one idea
 
-### Space and missiles pay for scale, then consumers take over
+In 1958, Jack Kilby at Texas Instruments placed multiple electronic components on a single germanium slab — the first integrated circuit. Months later, Bob Noyce at Fairchild Semiconductor used Jean Hoerni's 'planar process' to build a flat circuit with no free wires, making mass production possible. The two inventions were complementary, and both are credited as the birth of the chip. Where Kilby's version was a clever experiment, Noyce's was manufacturable — and manufacturability is everything in semiconductors.
 
-The space race and the Apollo programme created demand for small, dependable electronics, and military purchases such as those for the Minuteman II missile paid prices high enough to finance early production. By the mid-1960s Noyce and Moore at Fairchild were cutting prices sharply to reach civilian buyers, and by 1968 civilian computers were absorbing as many chips as the military. Moore's Law, the expectation that density would keep doubling, then fed a cycle in which investment and progress reinforced each other.
+### Photolithography: printing circuits with light
 
-## Chips on the Battlefield
+The key to mass-producing tiny transistors was photolithography, pioneered by Jay Lathrop: shining light through a patterned mask onto a light-sensitive chemical coating on silicon, then etching away the exposed material. This 'printing' process allowed engineers to replicate intricate circuit patterns with high precision and at scale. But precision alone was not enough — producing reliable chips also required ultra-pure materials, tightly controlled temperatures and pressures, and relentless trial-and-error. Engineers like Morris Chang at Texas Instruments painstakingly tweaked manufacturing steps until chip yields rose from near zero to commercially viable levels.
 
-### Making weapons accurate
+### From military niche to civilian explosion
 
-The effort to destroy the Thanh Hoa Bridge in Vietnam, where conventional bombs mostly missed, showed what was lacking. A Texas Instruments engineer, Weldon Word, supplied a silicon sensor that let a bomb follow a laser beam to its target, and the Paveway guided bomb turned frequent misses into reliable hits.
+Sputnik and the Apollo program created urgent demand for miniaturized, reliable electronics; NASA's Apollo guidance computer was packed with Fairchild chips. Military contracts, especially the Minuteman II missile, paid premium prices that funded early manufacturing scale. But by the mid-1960s, Noyce and Moore at Fairchild were slashing chip prices — from $20 to $2 — and targeting civilian markets. By 1968, civilian computers were buying as many chips as the military. Moore's Law formalized the expectation that transistor density would keep doubling, creating a self-reinforcing cycle of investment and innovation.
 
-### Substituting quality for quantity
+## Chips as Weapons: The Military-Industrial Logic
 
-Facing Soviet superiority in tanks, artillery and manpower, Pentagon figures such as William Perry and Andrew Marshall's Office of Net Assessment argued for using American microelectronics to make each weapon far deadlier rather than matching the opponent unit for unit. Precision-guided munitions, cruise missiles and surveillance systems embodied this 'offset strategy'. The Gulf War in 1991 appeared to validate it, as chip-guided weapons destroyed Iraqi armour with results that startled observers.
+### Laser-guided bombs transform warfare
 
-### Why the Soviets could not follow
+During the Vietnam War, U.S. aircraft dropped thousands of conventional bombs on the Thanh Hoa Bridge with almost no effect — most bombs simply missed. Texas Instruments engineer Weldon Word solved the problem between 1965 and 1972 by attaching a simple silicon quadrant sensor to a bomb fin assembly. The sensor tracked a laser beam aimed at the target and steered the bomb onto it. The Paveway laser-guided bomb turned a near-zero hit rate into consistent precision strikes. Chips had made weapons smart.
 
-The USSR built a dedicated chip centre at Zelenograd and ran a large espionage effort, Directorate T, to acquire Western designs and tools. It could copy particular chips but never matched the manufacturing know-how needed to produce them reliably in volume. Without a civilian market, price signals or a culture of incremental improvement, the system could not adapt, even after Marshal Ogarkov warned that precision weapons had undermined Soviet numerical strength.
+### The Pentagon's 'offset strategy'
 
-## Industrial Rivalry and the Rise of the Foundry
+In the late 1970s, Pentagon official William Perry recognized that the Soviet Union outnumbered NATO in tanks, artillery, and troops. Rather than matching numbers, Perry championed an 'offset strategy': use American microelectronics to make each weapon far more lethal and accurate than any Soviet equivalent. Andrew Marshall's Office of Net Assessment pushed for precision-guided munitions, cruise missiles, and battlefield surveillance systems. The logic was that a smart bomb that always hits its target is worth far more than a dozen dumb bombs. By the 1991 Gulf War, this strategy was validated — chip-guided weapons destroyed Iraqi armor at a ratio that stunned military observers worldwide.
 
-### Japan and Korea challenge the Americans
+### Soviet failure to keep up
 
-Japan was drawn into the American semiconductor network as a Cold War choice. Sony licensed transistor technology and built consumer goods that created demand, and by the 1980s Hitachi, NEC and Toshiba had moved into memory chips with the help of cheap loans, subsidies, a protected home market and some industrial espionage. A 1980 Hewlett-Packard study found their chips failed far less often than American ones, and by 1985 Intel held under 2 percent of the DRAM market.
+The Soviet Union built Zelenograd as its own 'chip city' and ran a massive espionage operation — Directorate T — to steal Western semiconductor designs and equipment. They succeeded in copying individual chips but failed to build competitive manufacturing capability. A copied design is useless without the process know-how to produce it reliably at scale. The USSR's closed, centrally planned economy had no civilian market to drive chip consumption, no pricing signals to guide investment, and no culture of iterative trial-and-error improvement. Soviet Marshal Ogarkov warned his superiors that American precision weapons had made Soviet numerical advantages obsolete, but the system could not respond fast enough.
 
-Samsung entered chips in the early 1980s with state subsidies and cheap credit. American producers first saw Korean firms as a useful counterweight to Japan, and the 1986 semiconductor tariffs set a price floor that made Korean sales more profitable. Samsung built on Micron's designs, kept investing through downturns, and became the largest memory producer. Micron itself survived by keeping its chips simple and its costs low.
+## Asia Enters the Game: Japan, Korea, and Taiwan
 
-### Intel narrows its focus
+### Japan's transistor radio to DRAM dominance
 
-Andy Grove answered the Japanese threat with harsh internal debate and a decision to leave DRAM altogether and concentrate on microprocessors. IBM's 1981 PC, built around an Intel chip and Microsoft software, helped make Intel's x86 architecture dominant. Grove also insisted on replicating manufacturing conditions exactly across all plants, a discipline learned from the Japanese competitors who had almost beaten him.
+Japan was deliberately integrated into the American semiconductor network as a Cold War strategy. Sony licensed transistor technology from Bell Labs and innovated consumer products — the transistor radio, early televisions — that drove global demand for chips. By the 1980s, Japanese firms like Hitachi, NEC, and Toshiba had pivoted to DRAM memory chips, backed by cheap bank loans, government subsidies through the VLSI program, a protected domestic market, and industrial espionage. A 1980 Hewlett-Packard study found Japanese chips had four to ten times lower failure rates than American ones. By 1985, Intel held only 1.7 percent of the global DRAM market.
 
-### Separating design from fabrication
+### Intel's pivot and America's recovery
 
-Morris Chang founded TSMC in Taiwan in 1987 with government backing, and built it as a pure-play foundry that manufactured only chips designed by others. This spared designers from having to finance billion-dollar fabs, and firms such as Qualcomm, Nvidia and later Apple could specialise in design. Over three decades TSMC accumulated process expertise that carried it past Intel to the top of advanced manufacturing.
+Andy Grove at Intel responded to Japanese competition with brutal internal discipline — 'constructive confrontation' — and made the wrenching decision to abandon DRAM entirely and focus solely on microprocessors. IBM's 1981 PC used an Intel chip and Microsoft software, and as the PC market exploded, Intel's x86 architecture became a near-monopoly. Grove also adopted a 'copy exactly' manufacturing philosophy, replicating process conditions across all facilities with obsessive precision — borrowing the Japanese discipline that had nearly killed him. Meanwhile, Micron Technology in Boise, Idaho, survived by designing simpler, cheaper DRAM chips and keeping costs ruthlessly low, eventually selling its design technology to Samsung.
 
-The same split, helped by the Mead-Conway design revolution, shaped what designers built: Qualcomm's wireless modems enabled smartphones, Nvidia's GPUs proved suited to the parallel computation behind machine learning, and Arm's licensed, energy-efficient architecture won mobile. Intel's refusal, over margin worries, to make the first iPhone chip pushed mobile toward TSMC and Arm and began its long slide.
+### Samsung bets the company on chips
 
-## Chokepoints and the Technology Contest with China
+South Korean conglomerate Samsung entered semiconductors in the early 1980s under founder Lee Byung-Chul, backed by government subsidies and cheap credit. U.S. chipmakers initially welcomed Korean producers as counterweights to Japan. When U.S.-Japan trade tensions produced semiconductor tariffs in 1986, the resulting price floor made Korean DRAM sales more profitable. Samsung used Micron's designs, invested aggressively in capacity even during downturns, and eventually became the world's largest memory chip producer. Korea's rise illustrated how state-backed investment combined with market discipline could leapfrog established players.
 
-### The machine only one company can build
+### Morris Chang and the foundry revolution
 
-As transistor features dropped below the wavelength of visible light, older lithography failed, and the industry turned to extreme ultraviolet light at 13.5 nanometres. Producing and focusing it took decades, billions of dollars and cooperation among laboratories, defence agencies and firms on three continents.
+Morris Chang, who had spent decades improving manufacturing yields at Texas Instruments, founded TSMC in Taiwan in 1987 with backing from the Taiwanese government. His insight was radical: instead of designing and manufacturing chips for his own products, TSMC would manufacture chips designed by others — a 'pure-play foundry.' This model dramatically lowered the barrier to entry for chip designers, who no longer needed to build billion-dollar fabs. Fabless companies like Qualcomm, Nvidia, and later Apple could focus entirely on design, outsourcing fabrication to TSMC. Over three decades, TSMC accumulated unmatched process expertise, eventually surpassing Intel and becoming the world's dominant manufacturer of advanced chips.
 
-ASML, spun out of Philips in 1984, ended up as the only maker of these machines. American lithography leader GCA collapsed through poor management, and Nikon lost the EUV race. ASML assembled the best components worldwide, including lasers from Cymer, mirrors from Zeiss and research from US national labs, and benefited from being seen as neutral in US-Japan disputes. It bought SVG, the last major American competitor, in 2001. Each machine costs over $100 million and is required for chips below 7 nanometres.
+## The Lithography Chokepoint: ASML and EUV
 
-The expense pushed rivals out: GlobalFoundries dropped its 7-nanometre EUV effort in 2018, leaving only TSMC, Samsung and, barely, Intel. TSMC committed early and held half the world's EUV tools by 2020, while Intel's delays let Apple, AMD and others move their top work to TSMC.
+### Why lithography became the bottleneck
 
-### China's dependence and its drive for independence
+By the 1990s, transistors were shrinking to hundreds of nanometers — smaller than the wavelength of visible light — and conventional lithography could no longer print them accurately. The industry needed a new light source with a much shorter wavelength. Extreme ultraviolet (EUV) light, at 13.5 nanometers, could do the job, but generating and focusing it required engineering at the absolute edge of what was physically possible. The development took decades, cost billions, and involved national laboratories, defense agencies, and companies from three continents.
 
-China imports more chips by value than oil, and its technology firms depend on foreign designs or fabrication. Xi Jinping treats self-sufficiency as a security matter, and Made in China 2025 aimed to cut the imported share from 85 to 30 percent, supported by a state 'Big Fund' worth tens of billions. Yet China holds only about 6 percent of the global chip supply chain and cannot make advanced chips at home.
+### ASML's unlikely monopoly
 
-Its routes to capability included joint ventures and licensing with IBM, AMD, Qualcomm and Arm, and acquisition attempts by Tsinghua Unigroup that US regulators blocked. Huawei's HiSilicon designed competitive phone processors but depended on TSMC to build them, a weakness that later proved fatal.
+ASML was spun out of Philips in the Netherlands in 1984 and initially competed with Nikon and GCA of the United States. GCA, America's lithography leader, collapsed due to management failures and customer neglect, and Nikon ultimately lost the EUV race. ASML succeeded by sourcing the best components globally — laser technology from Cymer in California, ultra-precise mirrors from Zeiss in Germany, and research from U.S. national labs — and by being perceived as a neutral supplier in U.S.-Japan trade disputes. It bought SVG, America's last major lithography firm, in 2001. Today, ASML is the sole manufacturer of EUV machines, which cost over $100 million each and are essential for producing any chip below 7 nanometers.
 
-### Supply chains as a weapon
+### EUV reshapes the competitive landscape
 
-Early in the Trump administration the focus was tariffs, but hawks argued chips were the real arena. ZTE was nearly ruined in 2018 when cut off from American components, then rescued after an appeal from Xi, and Fujian Jinhua was indicted over Micron trade secrets. The decisive step came in May 2020, when a rule barred sales to Huawei of any chip made anywhere with American equipment or software. TSMC complied, and Huawei's phone and server businesses collapsed for lack of chips.
+The cost and complexity of EUV lithography proved too great for many chipmakers. GlobalFoundries canceled its 7-nanometer EUV program in 2018. That left only three companies capable of producing leading-edge logic chips: TSMC, Samsung, and — barely — Intel. TSMC bet heavily on EUV, installing half of all the world's EUV tools by 2020, while Intel repeatedly delayed its transition and fell behind. Apple, AMD, and other major chip designers moved their most advanced work to TSMC. The EUV machine became both a symbol and an instrument of the extraordinary concentration of chipmaking capability in a handful of companies and a single small island.
 
-The 5G dispute carried the same logic. Huawei led the world in 5G equipment by 2017, but Washington argued its ties to Chinese intelligence made it a surveillance risk. Australia, Japan, New Zealand and eventually the UK excluded it, while Germany resisted.
+## China's Semiconductor Ambition and America's Response
 
-### Limits on China's catch-up
+### China's deep dependence and determination
 
-The sanctions worked as a 'Sputnik moment' that prompted more state money, but many ventures were frauds or failures; HSMC in Wuhan was a sham and Tsinghua Unigroup collapsed under debt. ASML cannot export EUV machines to China, which blocks production below roughly 7 nanometres. China's share of fabrication may reach about 24 percent by 2030, still generations behind the leading edge, and most experts judge full self-sufficiency unattainable.
+China imports more semiconductors by value than it imports oil. Its tech giants — from data center operators to smartphone makers to surveillance system builders — all depend on chips designed or manufactured outside the country. Xi Jinping has called semiconductor self-sufficiency a national security imperative, and the Made in China 2025 plan set a target of reducing the imported chip share from 85 percent to 30 percent by 2025. The government's 'Big Fund' poured tens of billions of dollars into domestic chip firms. Yet despite enormous spending, China holds only about 6 percent of the global semiconductor supply chain and lacks the ability to produce advanced chips domestically.
 
-## Fragility and the Road Ahead
+### Technology transfer and its limits
 
-### What the shortage exposed
+China pursued semiconductor capabilities through joint ventures and licensing deals with IBM, AMD, Qualcomm, and Arm. AMD licensed x86 technology to a Chinese consortium that included Sugon, a supercomputer firm linked to the Chinese military. Arm sold 51 percent of its China subsidiary to local investors. Tsinghua Unigroup, led by Zhao Weiguo, attempted to buy Micron, Lattice Semiconductor, and stakes in TSMC and MediaTek, all blocked by U.S. regulators. Huawei's chip design arm, HiSilicon, became skilled enough to design competitive smartphone processors — but still relied on TSMC to manufacture them, a dependency that would prove fatal when U.S. export controls tightened.
 
-The chip shortage of 2020 and 2021 halted car factories, delayed electronics and cost the world economy hundreds of billions of dollars. Immediate triggers were surging demand for PCs, gaming and 5G alongside automaker order cancellations followed by rushed reordering. The deeper cause was structural: the US share of global chip output had fallen from 37 percent in 1990 to about 12 percent, while Taiwan makes 37 percent of logic chips and a still larger share of the most advanced. A single TSMC fab produces chips found in products that underpin trillions of dollars of activity.
+### From trade friction to technology war
 
-### Taiwan as the pressure point
+The Trump administration initially focused on tariffs, but China hawks within the National Security Council argued that semiconductors were the real battleground. ZTE was nearly destroyed in 2018 when the Commerce Department cut off its access to American components for violating Iran sanctions — then revived after a personal appeal from Xi Jinping. Fujian Jinhua, a state-backed DRAM startup, was indicted for stealing Micron trade secrets and cut off from U.S. equipment. The pivotal escalation came in May 2020: a new rule declared that any chip manufactured anywhere in the world using American equipment or software could not be sold to Huawei. TSMC complied. Huawei's smartphone and server businesses collapsed from chip starvation.
 
-China's military regularly rehearses amphibious assaults near Taiwan. An invasion, blockade or even a credible threat could interrupt the supply of advanced chips for years, at a cost of hundreds of billions to partly repair, and some capabilities might never be reproduced elsewhere. The US, Europe, Japan and South Korea have launched subsidy programmes to build fabs, but TSMC and Samsung are keeping their most advanced processes at home, so the risk remains unresolved.
+### Huawei and the 5G battlefield
 
-### Slowing shrinkage, specialised silicon
+Huawei had emerged as the world's leading 5G network equipment supplier by 2017, offering technically advanced gear at competitive prices. The U.S. government argued that Huawei's close ties to Chinese intelligence services made its equipment a surveillance risk in Western telecommunications networks. Australia, Japan, New Zealand, and eventually the United Kingdom banned Huawei from their 5G buildouts. Germany resisted U.S. pressure. The 5G dispute illustrated how semiconductors had become inseparable from geopolitical competition: the chips inside a base station determined not just its performance but whose intelligence services might access the data flowing through it.
 
-Moore's Law is losing pace as transistors near physical limits, but engineers see routes forward through new transistor structures, three-dimensional stacking and combining specialised components. AI is increasing demand for purpose-built chips over general-purpose ones. Russia's invasion of Ukraine added a further lesson: with a weak domestic chip industry and Western components cut off, Russia's production of precision weapons suffered. The book's broader point is that leadership in chip design, manufacturing and equipment confers decisive advantage across economic and military competition in this century.
+### China's response: ambition meets reality
+
+U.S. sanctions acted as a 'Sputnik moment' for China's chip industry, triggering a surge of government funding. But many projects proved to be scams or spectacular failures — HSMC, a supposed Wuhan-based chipmaker, turned out to be a fraudulent scheme, and Tsinghua Unigroup collapsed under debt. The fundamental obstacles remain: China cannot acquire EUV lithography machines, which ASML is prohibited from exporting to China. Without EUV, China cannot produce chips below about 7 nanometers. China's fabrication share is expected to rise to roughly 24 percent by 2030, but its chips will lag behind the leading edge by several generations. True semiconductor self-sufficiency is, in the judgment of most experts, not achievable.
+
+## The World Chips Built — and the Fragile Future
+
+### Fabless design and the AI revolution
+
+The separation of chip design from chip manufacturing — enabled by TSMC's foundry model and the Mead-Conway design revolution — unleashed a generation of fabless companies. Qualcomm built wireless modems that made smartphones possible. Nvidia designed GPUs for graphics and then unlocked their ability to run the parallel computations that power machine learning. Arm's energy-efficient architecture, licensed rather than sold, won the mobile market while Intel's x86 clung to servers and PCs. Intel's decision not to manufacture the first iPhone chip — rejected by CEO Paul Otellini over margin concerns — handed the mobile market to TSMC and Arm and set Intel on a long decline.
+
+### The chip shortage reveals hidden fragility
+
+The COVID-19 pandemic triggered a global chip shortage in 2020 and 2021 that idled automobile factories, delayed electronics launches, and cost the global economy hundreds of billions of dollars. The immediate cause was demand spikes in PCs, gaming, and 5G combined with automakers canceling orders and then scrambling to reorder. But the deeper cause was structural: decades of offshoring had left the United States producing only about 12 percent of the world's chips, down from 37 percent in 1990. Taiwan alone produces 37 percent of all logic chips and an even higher share of the most advanced ones. A single factory — TSMC's most advanced fab — manufactures chips used in products that collectively account for trillions of dollars of economic activity.
+
+### Taiwan: the world's most dangerous chokepoint
+
+The concentration of advanced chip manufacturing in Taiwan creates a strategic vulnerability with no modern precedent. China's People's Liberation Army regularly conducts amphibious assault exercises near the island. An invasion, a blockade, or even a credible threat of conflict could disrupt the global supply of advanced chips in ways that would take years and hundreds of billions of dollars to partially repair — and some capabilities might never be replicated outside Taiwan. The U.S., Europe, Japan, and South Korea have all launched subsidized fab-building programs in response, but TSMC and Samsung are keeping their most advanced processes at home. The geopolitical risk is real and not yet resolved.
+
+### The road ahead: new architectures and persistent geopolitics
+
+Moore's Law is slowing — transistors are approaching physical limits — but engineers see paths forward through gate-all-around transistors, 3D chip stacking, and heterogeneous integration of specialized components. AI is driving demand for purpose-built chips rather than general-purpose processors. Russia's invasion of Ukraine demonstrated another dimension of semiconductor leverage: Russia, with a weak domestic chip industry, was cut off from Western components and saw its precision weapon production crippled. Chips are no longer merely a technology product; they are the sinew of economic and military power. Whoever leads in semiconductor design, manufacturing, and equipment will hold decisive advantages in every domain of 21st-century competition.
 
 ---
 

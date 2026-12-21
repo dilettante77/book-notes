@@ -4,98 +4,117 @@
 
 *A summary of the book by Eben Hewitt*
 
-Technology · 21 December 2026 · 7 min read
+Technology · 21 December 2026 · 13 min read
 
-> Technologists often have deep expertise but struggle to make their case to the people who control budgets and direction. Eben Hewitt's book offers a set of reusable strategy patterns, borrowed largely from consulting practice, that help them think rigorously, frame their work in business terms, and present it so that executives can act on it.
+> Most technologists speak code fluently but fumble in the boardroom — this book gives them the strategic vocabulary, frameworks, and communication patterns to win funding, shape company direction, and finally be heard by executives.
 
 ## Key ideas
 
-1. Strategy is about gaining leverage beyond what your starting position implies, which means choosing carefully where to act and how to define the problem.
-2. Every list, option set and recommendation should be non-overlapping and complete, a discipline the book treats as the check on all its other patterns.
-3. Good analysis moves quickly from a hypothesis to testing, uses honest ranges instead of false numeric precision, and ranks options by how easy and how valuable they are.
-4. Scanning the outside world and the competitive landscape lets technology proposals connect to forces executives already worry about.
-5. Portfolio-style tools for applications, business units and sourcing choices turn business priorities into specific technology decisions.
-6. Formal architecture documents earn their keep only when they are defended before the people who build the system and when their quality requirements are written into delivery work.
-7. A strategy is sold by stating the request on the first slide, drafting headlines before content, and bridging vision to execution through a roadmap and a tactical plan.
-8. The 39 patterns can be used alone, in small clusters or as a complete system, depending on the size of the problem.
+1. Strategy is the art of creating power from your starting position — deciding where to act, what problems to define, and how to shape a course of action for greatest advantage.
+2. MECE (Mutually Exclusive, Collectively Exhaustive) is the foundational metapattern: every list, analysis, and recommendation must be non-overlapping and complete.
+3. Sound analysis follows five questions: define the problem, clarify semantics, enumerate possible outcomes, assign probabilities (using informal Bayesian reasoning), and score options by ease and impact.
+4. External scanning tools — PESTEL, Scenario Planning, Futures Funnel, and Backcasting — anchor technology strategy in the real world and make it legible to non-technical executives.
+5. Industry analysis frameworks (Porter's Five Forces, SWOT, Ansoff Growth Matrix) reveal where a company is vulnerable, where it can grow, and how technology choices either defend or advance competitive position.
+6. Corporate-level patterns — Value Chain, Growth-Share Matrix, Application Portfolio Management, Build/Buy/Partner, and Due Diligence — translate business priorities into concrete technology decisions.
+7. Formal Architecture Definitions (covering Business, Application, Data, and Infrastructure dimensions) are not bureaucratic overhead but the mechanism that makes strategy executable inside development teams.
+8. Communication patterns — Ghost Deck, Ask Deck, Strategy Deck, Roadmap, and Tactical Plan — structure how strategy is packaged and sold to decision-makers, with the ask always stated on slide one.
+9. All 39 patterns work individually or compose together into a full strategy system, giving technologists a repeatable, consultant-grade approach to securing approval and funding.
 
-## Why the Technologist Must Think Like a Strategist
+## Why Technologists Need Strategy Patterns
 
-### Seeing the business water
+### The fish-and-water problem
 
-Hewitt starts from the observation that people in technology tend to overlook the business setting in which their work sits, much as a fish overlooks water. His remedy is to learn the vocabulary of business and use it. The book draws on methods popularised by major consulting firms and business schools, and on the author's own time as a CTO, CIO and chief architect, and packages them as patterns in the spirit of software design patterns.
+Technologists are often blind to the most obvious realities around them — the business context in which their work lives. Like a fish unaware of water, they miss the strategic currents shaping every decision. Eben Hewitt argues that to be effective, technologists must learn to 'speak the language of business.' This book acts as a Rosetta Stone, translating between technical expertise and executive decision-making. Drawing on frameworks from McKinsey, BCG, Bain, and Harvard Business School, combined with Hewitt's own experience as a CTO, CIO, and Chief Architect, the book offers a pattern-based system — analogous to software design patterns — for producing strategies that secure funding and drive real organizational change.
 
-### Strategy as leverage
+### What strategy actually means
 
-In this account, strategy is not a document or a slogan. It is the decision about where to commit resources in pursuit of a goal, and it succeeds when it produces more power than your starting position would suggest. For technologists that means spotting opportunities and problems, stating them precisely, and shaping a response that benefits the organisation. Strategy operates at several organisational levels and has to fit the culture and the ability to execute, since a mismatch with culture will undo it.
+Strategy is not a slide deck or a mission statement. Borrowing from military theorist Antoine-Henri Jomini, Hewitt defines strategy as deciding where to act — allocating resources to a method in pursuit of a goal. Lawrence Freedman sharpens this further: strategy is 'the art of creating power,' getting more leverage than your starting position would suggest. For technologists, this means identifying business opportunities and problems, defining them precisely, and shaping a course of action that gives the organization its greatest advantage. Strategy exists at multiple levels — corporate, divisional, departmental — and must always be aligned with culture and execution, or as Peter Drucker famously warned, 'Culture eats strategy for breakfast.'
 
-### Where architecture and strategy meet
+### The architect as strategist
 
-Hewitt argues that the architect and the strategist are becoming one role. Drawing on the broad training Vitruvius expected of architects, he says a modern technology architect should model where the organisation stands, how readily it can move, and what potential lies in its relationships and options. The architect also contains entropy through standards, specifies qualities such as scalability and security, and weighs trade-offs. Done proactively, this makes the architect a contributor to company direction rather than a caretaker of technical rules.
+The roles of Chief Architect and Chief Strategist are increasingly converging. Drawing on Vitruvius's ancient requirements for architects — encompassing manual labor, theory, history, philosophy, mathematics, and politics — Hewitt argues that a modern technology architect must create models for three things: position (current capabilities), velocity (ability to move and adjust), and potential (the value of relationships and options). An architect's three core concerns are containing entropy by defining standards, specifying nonfunctional requirements like scalability and security, and navigating trade-offs. When these concerns are addressed strategically rather than reactively, the architect becomes an organizational asset rather than a technical custodian.
 
-## Disciplined Thinking Before Any Recommendation
+## Analysis Foundations
 
-### Non-overlapping, complete, and memorable
+### MECE: the metapattern behind all good thinking
 
-The book's metapattern is MECE: the items in any list should not overlap and together should cover the whole space. Hewitt pairs it with a preference for short lists of three or five items so that they stick. A literary parody of animal classification serves as a comic example of what a failed taxonomy looks like. The payoff is that executives can trust a recommendation as complete and not tilted toward a favoured option.
+Every strategy rests on lists, and every list must be MECE — Mutually Exclusive (no overlapping items) and Collectively Exhaustive (nothing left out). Hewitt calls MECE a metapattern because it validates all other patterns. A MECE list of database options, for example, gives executives confidence that the recommendation is complete and unbiased. Paired with the Rule of Three — keeping lists to three or five items for memorability — MECE transforms vague brainstorming into crisp, defensible analysis. Borges's deliberately absurd taxonomy of animals is used as a comic counterexample: a classification where animals are divided into 'those belonging to the Emperor,' 'embalmed ones,' and 'those that tremble as if they were mad' is neither mutually exclusive nor exhaustive.
 
-### Finding causes rather than patching symptoms
+### Logic Trees and the Five Whys
 
-Logic trees break a problem into candidate causes or candidate solutions, and the repeated question 'why?' keeps the team digging until it reaches the root. A well-known story about a monument eroding too quickly shows how this can reveal a cheap fix where an obvious fix would have been costly.
+A Logic Tree (or Issue Tree) decomposes a problem into its root causes (Diagnostic Logic Tree) or its solution space (Solution Logic Tree). Combined with the Five Whys technique — repeatedly asking why until a root cause surfaces — it prevents organizations from solving symptoms rather than problems. Hewitt's illustration is memorable: the Jefferson Monument in Washington was eroding unusually fast. Asking why repeatedly revealed that harsh cleaning chemicals were used frequently, because birds congregated there, because the lights attracted insects early, because the lights were turned on earlier than elsewhere. The solution cost almost nothing: delay switching on the lights. Without the Logic Tree discipline, the 'solution' might have been expensive resealing of the stone.
 
-### Hypotheses, probabilities and priorities
+### Hypothesis-driven analysis
 
-Following consulting habits, Hewitt encourages forming a bold early hypothesis from limited data and testing it quickly instead of waiting for complete information. His five-question routine moves from defining the problem to clarifying terms, listing possible outcomes, estimating how likely each is, and scoring the options on ease and impact so the work can be ordered. He warns against false precision and favours informal Bayesian updating expressed as broad ranges. He also cautions against assuming the future will repeat the past, and recommends holding several hypotheses at once and revising them as evidence arrives.
+McKinsey consultants are famous for forming early hypotheses — bold claims about why something might be the case — based on limited data, then testing them rapidly. Hewitt structures this into five questions: What propositions describe the problem? What do the key terms actually mean? What are the possible outcomes? How probable is each outcome? How do ease and impact score each option? The fifth question produces a 2x2 scatterplot: easy and high-impact work goes first (green quadrant), hard and low-impact work goes last (red quadrant). This framework converts fuzzy strategic thinking into a prioritized action list. The key insight is that you never need all the data — form a hypothesis quickly, test it, and revise.
 
-## Situating a Strategy in the World and the Market
+### Probabilistic reasoning and avoiding false precision
 
-### Scanning the environment
+Technologists are especially prone to false precision — expressing probabilities as specific percentages (73.4%) when the underlying uncertainty does not support that accuracy. Hewitt recommends informal Bayesian reasoning instead: estimate a prior probability for a hypothesis, estimate how likely the evidence would be if the hypothesis were true versus false, and update to a posterior probability. Using ranges — High, Medium, Low — is more honest and more useful than fake decimal precision. He also warns against the 'inductive turkey' fallacy: past patterns do not guarantee future continuation. The correct posture is to hold multiple hypotheses simultaneously, update them frequently as new information arrives, and never confuse the unfamiliar with the improbable.
 
-PESTEL offers a complete, non-overlapping way to survey the external forces around a business, from government policy to regulation and climate. Hewitt suggests treating it as an annual piece of research and condensing it into appendix slides. Doing so anchors technology recommendations in conditions executives already track.
+## Reading the World and the Industry
 
-### Preparing for possible futures
+### PESTEL: scanning the external environment
 
-Scenario planning, which originated in Cold War strategic work, uses a workshop of varied leaders to imagine and assess alternative futures. Its purpose is readiness rather than prediction. The Futures Funnel compresses the results into one slide that separates what is possible, plausible, probable and preferred, and the author insists on discarding futures that are wished for but not plausible. Backcasting reverses the usual direction of thought: it begins with a concrete picture of the desired end state and repeatedly asks what must have come just before it, which is why it suits technology roadmaps.
+Before crafting any technology strategy, a strategist must understand the world it will inhabit. PESTEL — Political, Economic, Social, Technological, Environmental, Legal — is a MECE framework for environmental scanning. Each category prompts specific questions: What government policies affect your business? What are consumer spending trends? How are generational attitudes shifting? What is the pace of IoT or AI adoption? What climate or sustainability pressures exist? What new regulations are emerging? Hewitt recommends treating PESTEL as an annual research paper, distilling it into slides for a strategy deck appendix. The output grounds technology recommendations in external reality, making them far more credible to executives who are already thinking about these forces.
 
-### Competitive position and growth options
+### Scenario Planning and the Futures Funnel
 
-Porter's Five Forces helps a technologist describe the competitive pressures a company faces and show where technology protects or improves its position, with a simple colour coding of threat levels. The Ansoff Growth Matrix complements it by laying out the ways a company can grow with respect to its products and markets; a famous copier-industry challenge is cited as an instance of entering new markets with an existing kind of product.
+Scenario Planning, pioneered at the RAND Corporation during the Cold War, is an organized 'what if?' exercise. A workshop brings diverse leaders together to review world trends, define a strategic problem, brainstorm scenarios, assess their impact, and develop alternate paths. The goal is not prediction but preparedness — exercising the organizational imagination so that surprises are less paralyzing. The Futures Funnel distills this work onto a single executive slide: possible futures (everything that could happen), plausible futures (reasonable expectations), probable futures (likely outcomes), and preferred futures (desired outcomes). The crucial discipline is ignoring preferred-but-not-plausible scenarios — organizational fantasies that waste resources and credibility.
 
-## Turning Business Priorities into Technology Decisions
+### Backcasting: working backward from the desired future
 
-### Getting the right people on side
+While forecasting projects current trends forward, Backcasting starts with a vivid, concrete vision of the desired future state and works backward to identify the steps needed to reach it. The strategist imagines the 'Beautiful Future' without current-state constraints, then asks: what must have been true immediately before this state existed? And before that? Repeating this process surfaces a chain of antecedent milestones, each of which can be assigned a probability and prioritized. At each step, the strategist considers what must change in people, processes, and technology. Backcasting is particularly powerful for technology roadmaps because it forces a commitment to an end state rather than an open-ended journey of incremental improvements.
 
-Stakeholder alignment starts from a modest list of people and rates each by their power to steer or fund and by how much the strategy touches them. The resulting grid indicates how intensively to engage each person, from occasional check-ins through to joint development of the work. The point is that a technically sound strategy fails without organisational backing.
+### Porter's Five Forces and the Ansoff Growth Matrix
 
-### Locating value and treating assets as a portfolio
+Porter's Five Forces — Threat of New Entrants, Bargaining Power of Buyers, Threat of Substitutes, Bargaining Power of Suppliers, and Industry Rivalry — give technologists a framework to understand competitive pressure and identify where technology can defend or advance the company's position. For each force, the strategist states the company's current position, claims how technology supports or defends it, and color-codes threats red, yellow, or green. The Ansoff Growth Matrix complements this by mapping four growth strategies: Market Penetration (existing products, existing markets), Market Development (existing products, new markets), Product Development (new products, existing markets), and Diversification (new products, new markets). Canon's challenge to Xerox — a simpler, cheaper copier that opened entirely new market segments — is a textbook Ansoff Market Development move.
 
-Porter's Value Chain shows where in the business technology can reduce cost or improve activities, and the BCG Growth-Share Matrix helps sort business units by how they should be treated financially. Application Portfolio Management applies the same investment mindset to software: each application is scored on strategic alignment, health and cost, then placed on a grid that points to a course of action. This gives leaders a defensible answer when asked why IT spending is so high.
+## Corporate and Departmental Strategy Tools
 
-### Choosing how to acquire capability
+### Stakeholder alignment: doing work that matters to someone who matters
 
-Any new capability can be built, bought or obtained through a partnership, and each route trades speed, control and risk differently. Hewitt is frank that partnerships often disappoint and that anything central to the business should be owned. A structured due diligence assessment is the recommended companion to any purchase decision.
+The most technically brilliant strategy fails if it lacks organizational support. Hewitt's Stakeholder Alignment pattern starts with a simple list of 10 to 30 individuals — their names, titles, organizations, and contact details — drawn from executive leadership, peers, and execution teams. Each stakeholder is scored on two dimensions: Influence (their ability to change direction or ensure funding, 1–5) and Impact (how much the strategy affects them, 1–5). Plotting these on a 2x2 matrix produces four engagement strategies: Monitor low-influence, low-impact stakeholders with informal check-ins; Maintain Confidence with high-influence, low-impact executives through steering committees; Keep Informed low-influence, high-impact teams with email updates; and Collaborate actively with high-influence, high-impact partners in co-creation.
 
-### Making architecture binding
+### Value Chain and Growth-Share Matrix
 
-The author rejects the idea that formal architecture slows teams down, pointing to the careful design work behind some very successful systems. His Architecture Definition is a document that covers the business, application, data and infrastructure sides of a system and varies in length with the size of the change. Its value depends on being presented to developers, product managers and stakeholders in a defence-style review, and on carrying its nonfunctional requirements into the acceptance criteria of Agile user stories so that quality is tested along with features.
+Michael Porter's Value Chain decomposes a company into primary activities (inbound logistics, operations, outbound logistics, marketing and sales, service) and support activities (HR, IT, procurement). For technologists, every node in this chain is an opportunity: reduce technical debt, automate manual processes, migrate to cloud, modularize design, digitize logistics. The BCG Growth-Share Matrix categorizes business units into Cash Cows (low growth, high share — milk them), Stars (high growth, high share — protect and invest), Question Marks (high growth, low share — analyze carefully), and Dogs (low growth, low share — divest). Together, these tools help technology leaders align their portfolio decisions with where the business actually makes and loses money.
 
-## Packaging and Selling the Strategy
+### Application Portfolio Management
 
-### Drafting the story first
+Application Portfolio Management (APM) applies financial portfolio thinking to the application landscape. Every application is an asset with a cost, a risk profile, and a strategic value. The process involves listing business and technology goals, cataloguing all applications with their owners, scoring each against a rubric of questions (strategic alignment, technical health, cost to maintain), and plotting them on a 2x2 matrix. Applications fall into four categories: Grow or Evolve (high value, healthy), Tolerate (acceptable for now), Retire (low value, costly), and Reengineer, Modernize, or Replace (high value but unhealthy). APM answers the perennial executive question 'Why are we spending so much on IT?' with a defensible, data-driven portfolio story.
 
-Consultants begin with a ghost deck, in which only the slide headlines exist. Those headlines must carry the entire argument on their own, with body content merely supplying evidence. Testing the narrative before doing the research saves effort and lets others fill in slides once the storyline is agreed.
+### Build, Buy, or Partner
 
-### Leading with the request
+Every technology acquisition decision reduces to three options. Build gives maximum control, IP ownership, and long-term cost advantages, but requires time, talent, and tolerance for slower market entry. Buy (either off-the-shelf software or outright acquisition) offers the quickest time to market but sacrifices customization, ownership, and often requires adapting business processes to the product rather than the reverse. Partner — collaborating with another company where each contributes distinct value — offers shared risk and faster entry for complex undertakings, but surrenders the most control. Hewitt is candid: despite theoretical advantages, partnerships frequently fail, and companies should fully own anything core to their business. Due Diligence — a structured assessment scoring maintainability, security, resiliency, performance, and a dozen other dimensions on a 0–4 scale — is the essential companion to any Buy decision.
 
-Because executives have little time, the Ask Deck states the requested decision or funding on the first slide, along with a compact summary of the proposal, and treats the rest of the deck as a deeper look at that summary. The story builds tension around a problem or opportunity, lets objective data make the case, presents the plan that resolves it, and then repeats the ask. Supporting material goes in an appendix that may be longer than the deck itself.
+## Architecture as a Strategic Artifact
 
-### From vision to execution
+### Why formal Architecture Definitions matter
 
-A roadmap is a one-slide view of major milestones and the end state, built by working backward from the future. A tactical plan then converts approved strategy into concrete work, beginning with durations so that the team considers what can run in parallel before fixing dates. The MergeSort planning method, adapted from the algorithm, has people list work independently, merge the lists, rank items on likelihood and impact, and only then assign owners and deadlines, which limits groupthink.
+Hewitt forcefully rejects the 'move fast and break things' dismissal of formal architecture. Google's foundational success was built on meticulous architectural planning — detailed published papers for systems like web search and BigTable. Without formal Architecture Definitions, larger organizations suffer from confusion, churn, waste, and operational liabilities. The Architecture Definition template covers five sections: Metadata (system name, author, IETF requirement keywords), Business Architecture (org models, capabilities, Value Chain alignment, stakeholders), Application Architecture (standards, security, scalability, testability), Data Architecture (sources, strategy, volatility, migration, analytics), and Infrastructure Architecture (cloud requirements, deployments, disaster recovery, networking). The document scales from five pages for a component change to 150 pages for a greenfield system.
 
-### Using the patterns at different scales
+### The dissertation defense: making architecture executable
 
-The book's 39 patterns can stand alone, be combined in clusters for a mid-sized problem such as assessing a vendor acquisition, or be assembled into a full strategy or ask deck. Hewitt's closing message is that architects and technology managers who master them can shift from enforcing rules on developers to influencing where the company goes.
+An Architecture Definition Document sitting on a shared drive changes nothing. Hewitt adapts the academic dissertation defense as a mechanism for making architecture real: the architect presents the document to development leads, product managers, and stakeholders in a structured meeting. Participants read the document beforehand, major decisions are reviewed together, questions and objections surface, notes are taken, and the document is revised. Nonfunctional requirements from the Architecture Definition are then embedded directly into the acceptance criteria of functional user stories in Agile sprints, so quality attributes like scalability and security are tested alongside features rather than deferred to a post-launch audit. This process transforms architecture from a passive document into a living, executable contract.
+
+## Communicating and Selling Strategy
+
+### The Ghost Deck: structure before content
+
+Professional strategy consultants never start by filling slides with content. They start with a Ghost Deck — a wireframe in presentation software where only the headline of each slide is written. The critical discipline is that headlines alone must tell the complete story. A reader skimming only headlines should understand the argument, the evidence, and the recommendation without reading a single body bullet. The body of each slide exists solely to provide factual data supporting its headline's claim. This separation forces the strategist to test the narrative logic before investing hours in charts and research. Ghost Decks also enable efficient delegation: once headlines are approved, junior team members can research and populate each slide independently.
+
+### The Ask Deck: state the ask on slide one
+
+Executives have densely scheduled days and cannot afford to watch a 20-slide buildup before learning what is being requested of them. Hewitt's Ask Deck pattern is unambiguous: the first slide states the ask — the requested decision or funding amount — along with a summary of the current state, the proposed project, key milestones, duration, cost, and desired end state. Every subsequent slide is a 'double-click' into that summary. The deck follows a narrative arc: 'Imperil the hero' (show the dire situation or exciting opportunity using shock-and-awe data), 'Let the data drive' (present objective evidence like incident counts or technical debt metrics), 'Save the hero' (show the roadmap and team), and finally repeat the Ask. The appendix — often longer than the main deck — holds all supporting data for executives who want to go deeper.
+
+### Roadmaps, Tactical Plans, and the MergeSort method
+
+A Roadmap is an executive alignment tool: a single slide showing broad milestone deliverables and the desired end state, built using Backcasting to work from the future backward to today. A Tactical Plan translates the approved strategy into concrete steps, starting with durations (not dates) to force genuine thinking about parallel versus serial work before committing to a calendar. The MergeSort planning method — adapted from the sorting algorithm — runs a structured meeting where team members independently list all project aspects, combine their lists without bias, prioritize using a 2x2 likelihood-impact matrix, and then assign tasks and deadlines. This prevents groupthink and ensures comprehensive coverage. Together, Roadmap and Tactical Plan bridge the gap between strategic vision and day-to-day execution.
+
+### The full pattern system: 39 tools that compose
+
+The book's 39 patterns — spanning analysis, world context, industry context, corporate context, departmental tools, and communication — are designed to work at three scales. Used individually, a pattern like the Technology Radar or SWOT analysis delivers standalone value. Used in clusters, a handful of patterns can address a medium-scope strategic problem such as evaluating a vendor acquisition. Used comprehensively, the full system produces a board-ready Strategy Deck or a fully substantiated Ask Deck. A patterns map shows how the tools cluster and flow into one another. The ultimate message is practical: architects and technology managers who master these patterns move from policing developers to shaping company direction — and are compensated and respected accordingly.
 
 ---
 
