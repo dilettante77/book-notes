@@ -131,6 +131,21 @@ footer.note p{margin:0 0 .6rem}
   margin:1.4rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
 .todays .count a{color:var(--accent)}
 
+/* The week's reflection: bigger than a daily thought, because it is meant to
+   be returned to. The question is the part a reader carries, so it is set
+   apart rather than tucked in with the citations. */
+.deep .say{font:400 clamp(1.18rem,2.5vw,1.45rem)/1.6 var(--serif);color:var(--fg)}
+.deep .say p{margin:0 0 1rem}
+.deep .say p:last-child{margin-bottom:0}
+.deep .ask{font:600 clamp(1.02rem,2vw,1.15rem)/1.5 var(--serif);color:var(--accent);
+  margin:1.5rem 0 0;padding-left:1rem;border-left:3px solid var(--accent)}
+.deep .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:1.4rem 0 0}
+.deep .cite{font:.82rem/1.6 var(--sans);color:var(--muted);margin:.9rem 0 0}
+.deep .cite.faint{color:var(--faint);margin-top:.3rem}
+.deep .cite .k{color:var(--faint)}
+.deep .cite a{color:var(--accent)}
+.dayhead{margin:0 0 1.6rem}
+
 /* ---------- thoughts ---------- */
 /* The thought is the page's reason to exist, so it gets the serif and the size;
    the citations under it are deliberately small and sans, the way a footnote
