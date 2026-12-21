@@ -6,7 +6,7 @@ One non-fiction book, summarized, most weeks.
 
 | | |
 |---|---|
-| <img src="covers/technology-strategy-patterns.jpg" width="90" alt=""> | **[Technology Strategy Patterns](posts/technology-strategy-patterns/)**<br>Eben Hewitt · 21 December 2026<br><br>Most technologists speak code fluently but fumble in the boardroom — this book gives them the strategic vocabulary, frameworks, and communication patterns to win funding, shape company direction, and finally be heard by… |
+| <img src="covers/technology-strategy-patterns.jpg" width="90" alt=""> | **[Technology Strategy Patterns](posts/technology-strategy-patterns/)**<br>Eben Hewitt · 21 December 2026<br><br>Technologists often have deep expertise but struggle to make their case to the people who control budgets and direction. Eben Hewitt's book offers a set of reusable strategy patterns, borrowed largely from consulting… |
 
 ---
 
