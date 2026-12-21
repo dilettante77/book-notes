@@ -133,7 +133,7 @@
     <h3>The unresolved ending</h3>
     <p>Ross closes the book without a triumphant resolution. The classical tradition faces real challenges: audiences aging, the gap between living composers and concert-hall repertoire still wide, the cultural prestige of the early twentieth century irretrievably gone. Yet twentieth-century works by Stravinsky, Bartók, Shostakovich, Britten, Janáček, and Strauss have entered the standard repertory. Living composers like Adams, Glass, Reich, and Arvo Pärt command real mass followings. The impulse to pit classical music against popular culture has lost its intellectual force — young composers and pop artists constantly blur the lines. Ligeti, in his final years, feared he would be forgotten. Ross suggests instead that classical music, a thousand years old, is not dying but may be entering a new phase: more global, more plural, and less certain of its own boundaries than at any point in its history.</p>
   </section>
-  <footer class="note"><p><strong>Get <em>The Rest Is Noise: Listening to the Twentieth Century</em> by Alex Ross:</strong> <a href="https://www.amazon.com/dp/1429932880" rel="noopener nofollow">Amazon</a> · <a href="https://us.macmillan.com/search?q=The%20Rest%20Is%20Noise%3A%20Listening%20to%20the%20Twentieth%20Century" rel="noopener nofollow">Farrar</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
+  <div class="react" data-slug="the-rest-is-noise-listening-to-the-twentieth-century" data-api="http://127.0.0.1:8791" hidden><button type="button" class="react-btn"><span class="react-mark" aria-hidden="true">♥</span> <span class="react-label">Found this useful</span> <span class="react-n"></span></button></div><footer class="note"><p><strong>Get <em>The Rest Is Noise: Listening to the Twentieth Century</em> by Alex Ross:</strong> <a href="https://www.amazon.com/dp/1429932880" rel="noopener nofollow">Amazon</a> · <a href="https://us.macmillan.com/search?q=The%20Rest%20Is%20Noise%3A%20Listening%20to%20the%20Twentieth%20Century" rel="noopener nofollow">Farrar</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
   </article>
   </main>
   <script>(function(){
@@ -153,6 +153,27 @@
     if(cur&&byId[cur])byId[cur].classList.add('on');
   },{rootMargin:'-10% 0px -70% 0px'});
   document.querySelectorAll('section.part').forEach(function(s){io.observe(s);});
+})();</script>
+  <script>(function(){
+  var el=document.querySelector('.react'); if(!el) return;
+  var api=el.getAttribute('data-api'), slug=el.getAttribute('data-slug');
+  var btn=el.querySelector('.react-btn'), n=el.querySelector('.react-n');
+  var key='react:'+slug, done=false;
+  try{ done=localStorage.getItem(key)==='1'; }catch(e){}
+  function paint(c){ n.textContent=c>0?String(c):''; if(done){ btn.disabled=true; el.classList.add('done'); } }
+  fetch(api+'/counts?slugs='+encodeURIComponent(slug))
+    .then(function(r){ return r.ok?r.json():null; })
+    .then(function(d){ if(!d) return; el.hidden=false; paint((d.counts||{})[slug]||0); })
+    .catch(function(){});
+  btn.addEventListener('click',function(){
+    if(done) return;
+    done=true; btn.disabled=true; el.classList.add('done');
+    try{ localStorage.setItem(key,'1'); }catch(e){}
+    fetch(api+'/react',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({slug:slug})})
+      .then(function(r){ return r.ok?r.json():null; })
+      .then(function(d){ if(d&&typeof d.count==='number') paint(d.count); })
+      .catch(function(){});
+  });
 })();</script>
 </body>
 </html>

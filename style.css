@@ -114,6 +114,18 @@ p{margin:0 0 1.15rem;text-wrap:pretty}
 .rail::-webkit-scrollbar-thumb{background:var(--rule);border-radius:2px}
 .rail:hover::-webkit-scrollbar-thumb{background:var(--faint)}
 
+/* Appreciation. Quiet by default and quieter once clicked: it is a signal to
+   the writer, not a score for the reader. */
+.react{margin:3.5rem 0 0}
+.react-btn{display:inline-flex;align-items:center;gap:.1rem;font:500 .85rem/1 var(--sans);
+  color:var(--muted);background:var(--surface);border:1px solid var(--rule);
+  border-radius:999px;padding:.6rem 1.1rem;cursor:pointer;transition:color .15s,border-color .15s}
+.react-btn:hover:not(:disabled){color:var(--accent);border-color:var(--accent)}
+.react-btn:disabled{cursor:default}
+.react.done .react-btn{color:var(--accent);border-color:var(--accent);background:var(--accent-soft,transparent)}
+.react-mark{font-size:.95rem;line-height:1}
+.react-n{font-variant-numeric:tabular-nums;color:var(--faint);margin-left:.35rem}
+.react.done .react-n{color:var(--accent)}
 footer.note{margin:4rem 0 0;padding:1.5rem 0 0;border-top:1px solid var(--rule);
   font:.9rem/1.6 var(--sans);color:var(--muted)}
 footer.note a{color:var(--muted)}
