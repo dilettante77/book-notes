@@ -119,6 +119,32 @@ footer.note{margin:4rem 0 0;padding:1.5rem 0 0;border-top:1px solid var(--rule);
 footer.note a{color:var(--muted)}
 footer.note p{margin:0 0 .6rem}
 
+/* ---------- thoughts ---------- */
+/* The thought is the page's reason to exist, so it gets the serif and the size;
+   the citations under it are deliberately small and sans, the way a footnote
+   sits under a line rather than competing with it. */
+.thoughts{display:flex;flex-direction:column;gap:3.5rem;max-width:40rem}
+.thought{padding-bottom:3.5rem;border-bottom:1px solid var(--rule)}
+.thought:last-child{border-bottom:0;padding-bottom:0}
+.thought .when{font:600 .72rem/1.4 var(--sans);letter-spacing:.11em;text-transform:uppercase;
+  color:var(--faint);margin:0 0 1rem}
+.thought .say{font:400 clamp(1.15rem,2.4vw,1.4rem)/1.55 var(--serif);color:var(--fg);margin:0}
+.thought .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:1.3rem 0 0}
+.tag{font:600 .7rem/1 var(--sans);letter-spacing:.04em;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:.4rem .6rem}
+.thought .cite{font:.82rem/1.6 var(--sans);color:var(--muted);margin:.9rem 0 0}
+.thought .cite.faint{color:var(--faint);margin-top:.3rem}
+.thought .cite .k{color:var(--faint)}
+.thought .cite a{color:var(--accent)}
+
+.weeks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+.weeks li{padding:1.6rem 0;border-bottom:1px solid var(--rule)}
+.weeks .w{font:600 1.15rem/1.3 var(--serif);color:var(--fg);text-decoration:none}
+.weeks .w:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+.weeks .n{font:.78rem/1 var(--sans);color:var(--faint);margin-left:.7rem}
+.weeks p{font-size:.98rem;line-height:1.6;color:var(--muted);margin:.5rem 0 0;max-width:34rem}
+.empty{color:var(--muted)}
+
 /* ---------- index ---------- */
 .home{max-width:66rem;margin:0 auto;padding:0 1.5rem 6rem}
 .hero{padding:4.5rem 0 2.5rem;border-bottom:1px solid var(--rule);margin-bottom:3rem}
