@@ -19,10 +19,21 @@ a:hover{text-decoration-color:var(--accent)}
 /* ---------- reading progress ---------- */
 #bar{position:fixed;inset:0 auto auto 0;height:2px;width:0;background:var(--accent);z-index:9;transition:width .08s linear}
 
+/* ---------- masthead ---------- */
+/* The rail's "All summaries" link is desktop-only and the footer's is a whole
+   article away, so without this a phone reader has no way back to the index
+   short of scrolling to the end. */
+.mast{max-width:78rem;margin:0 auto;padding:1.4rem 1.5rem 0;display:flex;
+  align-items:baseline;justify-content:space-between;gap:1rem;font-family:var(--sans)}
+.mast .wordmark{font:600 1rem/1.2 var(--serif);color:var(--fg);text-decoration:none;letter-spacing:-.01em}
+.mast .wordmark:hover{color:var(--accent)}
+.mast .rss{font-size:.8rem;color:var(--faint);text-decoration:none}
+.mast .rss:hover{color:var(--accent)}
+
 /* ---------- post: wide grid, narrow measure ---------- */
 .post{max-width:78rem;margin:0 auto;padding:0 1.5rem 6rem;
   display:grid;gap:0 4rem;grid-template-columns:minmax(0,1fr);align-items:start}
-@media(min-width:62rem){.post{grid-template-columns:17rem minmax(0,1fr);padding-top:4rem}}
+@media(min-width:62rem){.post{grid-template-columns:17rem minmax(0,1fr);padding-top:2.5rem}}
 
 /* The rail is desktop-only: below the breakpoint its cover, metadata and
    contents list are carried by .m-head and details.m-toc instead, and leaving
