@@ -10,19 +10,19 @@ Technology · 21 December 2026 · 13 min read
 
 ## Key ideas
 
-1. Strategy is the art of creating power from your starting position — deciding where to act, what problems to define, and how to shape a course of action for greatest advantage\.
-2. MECE \(Mutually Exclusive, Collectively Exhaustive\) is the foundational metapattern: every list, analysis, and recommendation must be non\-overlapping and complete\.
-3. Sound analysis follows five questions: define the problem, clarify semantics, enumerate possible outcomes, assign probabilities \(using informal Bayesian reasoning\), and score options by ease and impact\.
-4. External scanning tools — PESTEL, Scenario Planning, Futures Funnel, and Backcasting — anchor technology strategy in the real world and make it legible to non\-technical executives\.
-5. Industry analysis frameworks \(Porter's Five Forces, SWOT, Ansoff Growth Matrix\) reveal where a company is vulnerable, where it can grow, and how technology choices either defend or advance competitive position\.
-6. Corporate\-level patterns — Value Chain, Growth\-Share Matrix, Application Portfolio Management, Build/Buy/Partner, and Due Diligence — translate business priorities into concrete technology decisions\.
-7. Formal Architecture Definitions \(covering Business, Application, Data, and Infrastructure dimensions\) are not bureaucratic overhead but the mechanism that makes strategy executable inside development teams\.
-8. Communication patterns — Ghost Deck, Ask Deck, Strategy Deck, Roadmap, and Tactical Plan — structure how strategy is packaged and sold to decision\-makers, with the ask always stated on slide one\.
-9. All 39 patterns work individually or compose together into a full strategy system, giving technologists a repeatable, consultant\-grade approach to securing approval and funding\.
+1. Strategy is the art of creating power from your starting position — deciding where to act, what problems to define, and how to shape a course of action for greatest advantage.
+2. MECE (Mutually Exclusive, Collectively Exhaustive) is the foundational metapattern: every list, analysis, and recommendation must be non-overlapping and complete.
+3. Sound analysis follows five questions: define the problem, clarify semantics, enumerate possible outcomes, assign probabilities (using informal Bayesian reasoning), and score options by ease and impact.
+4. External scanning tools — PESTEL, Scenario Planning, Futures Funnel, and Backcasting — anchor technology strategy in the real world and make it legible to non-technical executives.
+5. Industry analysis frameworks (Porter's Five Forces, SWOT, Ansoff Growth Matrix) reveal where a company is vulnerable, where it can grow, and how technology choices either defend or advance competitive position.
+6. Corporate-level patterns — Value Chain, Growth-Share Matrix, Application Portfolio Management, Build/Buy/Partner, and Due Diligence — translate business priorities into concrete technology decisions.
+7. Formal Architecture Definitions (covering Business, Application, Data, and Infrastructure dimensions) are not bureaucratic overhead but the mechanism that makes strategy executable inside development teams.
+8. Communication patterns — Ghost Deck, Ask Deck, Strategy Deck, Roadmap, and Tactical Plan — structure how strategy is packaged and sold to decision-makers, with the ask always stated on slide one.
+9. All 39 patterns work individually or compose together into a full strategy system, giving technologists a repeatable, consultant-grade approach to securing approval and funding.
 
 ## Why Technologists Need Strategy Patterns
 
-### The fish\-and\-water problem
+### The fish-and-water problem
 
 Technologists are often blind to the most obvious realities around them — the business context in which their work lives. Like a fish unaware of water, they miss the strategic currents shaping every decision. Eben Hewitt argues that to be effective, technologists must learn to 'speak the language of business.' This book acts as a Rosetta Stone, translating between technical expertise and executive decision-making. Drawing on frameworks from McKinsey, BCG, Bain, and Harvard Business School, combined with Hewitt's own experience as a CTO, CIO, and Chief Architect, the book offers a pattern-based system — analogous to software design patterns — for producing strategies that secure funding and drive real organizational change.
 
@@ -44,7 +44,7 @@ Every strategy rests on lists, and every list must be MECE — Mutually Exclusiv
 
 A Logic Tree (or Issue Tree) decomposes a problem into its root causes (Diagnostic Logic Tree) or its solution space (Solution Logic Tree). Combined with the Five Whys technique — repeatedly asking why until a root cause surfaces — it prevents organizations from solving symptoms rather than problems. Hewitt's illustration is memorable: the Jefferson Monument in Washington was eroding unusually fast. Asking why repeatedly revealed that harsh cleaning chemicals were used frequently, because birds congregated there, because the lights attracted insects early, because the lights were turned on earlier than elsewhere. The solution cost almost nothing: delay switching on the lights. Without the Logic Tree discipline, the 'solution' might have been expensive resealing of the stone.
 
-### Hypothesis\-driven analysis
+### Hypothesis-driven analysis
 
 McKinsey consultants are famous for forming early hypotheses — bold claims about why something might be the case — based on limited data, then testing them rapidly. Hewitt structures this into five questions: What propositions describe the problem? What do the key terms actually mean? What are the possible outcomes? How probable is each outcome? How do ease and impact score each option? The fifth question produces a 2x2 scatterplot: easy and high-impact work goes first (green quadrant), hard and low-impact work goes last (red quadrant). This framework converts fuzzy strategic thinking into a prioritized action list. The key insight is that you never need all the data — form a hypothesis quickly, test it, and revise.
 
@@ -76,7 +76,7 @@ Porter's Five Forces — Threat of New Entrants, Bargaining Power of Buyers, Thr
 
 The most technically brilliant strategy fails if it lacks organizational support. Hewitt's Stakeholder Alignment pattern starts with a simple list of 10 to 30 individuals — their names, titles, organizations, and contact details — drawn from executive leadership, peers, and execution teams. Each stakeholder is scored on two dimensions: Influence (their ability to change direction or ensure funding, 1–5) and Impact (how much the strategy affects them, 1–5). Plotting these on a 2x2 matrix produces four engagement strategies: Monitor low-influence, low-impact stakeholders with informal check-ins; Maintain Confidence with high-influence, low-impact executives through steering committees; Keep Informed low-influence, high-impact teams with email updates; and Collaborate actively with high-influence, high-impact partners in co-creation.
 
-### Value Chain and Growth\-Share Matrix
+### Value Chain and Growth-Share Matrix
 
 Michael Porter's Value Chain decomposes a company into primary activities (inbound logistics, operations, outbound logistics, marketing and sales, service) and support activities (HR, IT, procurement). For technologists, every node in this chain is an opportunity: reduce technical debt, automate manual processes, migrate to cloud, modularize design, digitize logistics. The BCG Growth-Share Matrix categorizes business units into Cash Cows (low growth, high share — milk them), Stars (high growth, high share — protect and invest), Question Marks (high growth, low share — analyze carefully), and Dogs (low growth, low share — divest). Together, these tools help technology leaders align their portfolio decisions with where the business actually makes and loses money.
 
