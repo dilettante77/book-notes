@@ -111,7 +111,7 @@
     <h3>The road ahead: new architectures and persistent geopolitics</h3>
     <p>Moore&#39;s Law is slowing — transistors are approaching physical limits — but engineers see paths forward through gate-all-around transistors, 3D chip stacking, and heterogeneous integration of specialized components. AI is driving demand for purpose-built chips rather than general-purpose processors. Russia&#39;s invasion of Ukraine demonstrated another dimension of semiconductor leverage: Russia, with a weak domestic chip industry, was cut off from Western components and saw its precision weapon production crippled. Chips are no longer merely a technology product; they are the sinew of economic and military power. Whoever leads in semiconductor design, manufacturing, and equipment will hold decisive advantages in every domain of 21st-century competition.</p>
   </section>
-  <div class="react" data-slug="chip-war-the-fight-for-the-worlds-most-critical-technology" data-api="http://127.0.0.1:8791" hidden><button type="button" class="react-btn"><span class="react-mark" aria-hidden="true">♥</span> <span class="react-label">Found this useful</span> <span class="react-n"></span></button></div><footer class="note"><p><strong>Get <em>Chip War: The Fight for the World&#39;s Most Critical Technology</em> by Chris Miller:</strong> <a href="https://www.amazon.com/dp/1982172029" rel="noopener nofollow">Amazon</a> · <a href="https://www.simonandschuster.com/search?q=Chip%20War%3A%20The%20Fight%20for%20the%20World&#39;s%20Most%20Critical%20Technology" rel="noopener nofollow">Scribner</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
+  <footer class="note"><p><strong>Get <em>Chip War: The Fight for the World&#39;s Most Critical Technology</em> by Chris Miller:</strong> <a href="https://www.amazon.com/dp/1982172029" rel="noopener nofollow">Amazon</a> · <a href="https://www.simonandschuster.com/search?q=Chip%20War%3A%20The%20Fight%20for%20the%20World&#39;s%20Most%20Critical%20Technology" rel="noopener nofollow">Scribner</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
   </article>
   </main>
   <script>(function(){
@@ -131,27 +131,6 @@
     if(cur&&byId[cur])byId[cur].classList.add('on');
   },{rootMargin:'-10% 0px -70% 0px'});
   document.querySelectorAll('section.part').forEach(function(s){io.observe(s);});
-})();</script>
-  <script>(function(){
-  var el=document.querySelector('.react'); if(!el) return;
-  var api=el.getAttribute('data-api'), slug=el.getAttribute('data-slug');
-  var btn=el.querySelector('.react-btn'), n=el.querySelector('.react-n');
-  var key='react:'+slug, done=false;
-  try{ done=localStorage.getItem(key)==='1'; }catch(e){}
-  function paint(c){ n.textContent=c>0?String(c):''; if(done){ btn.disabled=true; el.classList.add('done'); } }
-  fetch(api+'/counts?slugs='+encodeURIComponent(slug))
-    .then(function(r){ return r.ok?r.json():null; })
-    .then(function(d){ if(!d) return; el.hidden=false; paint((d.counts||{})[slug]||0); })
-    .catch(function(){});
-  btn.addEventListener('click',function(){
-    if(done) return;
-    done=true; btn.disabled=true; el.classList.add('done');
-    try{ localStorage.setItem(key,'1'); }catch(e){}
-    fetch(api+'/react',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({slug:slug})})
-      .then(function(r){ return r.ok?r.json():null; })
-      .then(function(d){ if(d&&typeof d.count==='number'){ paint(d.count); } })
-      .catch(function(){});
-  });
 })();</script>
 </body>
 </html>

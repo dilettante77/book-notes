@@ -129,7 +129,7 @@
     <h3>Where football is heading</h3>
     <p>Wilson concludes that the future of football lies in universality: players who can attack and defend, move across positions, and operate within a collective intelligence rather than as designated specialists. National styles are blurring as coaching methods and players cross borders constantly. Video and computer analysis make genuinely surprising tactical innovations almost impossible — any new idea spreads globally within months. Roberto Mancini argues future advances will come from physical preparation rather than tactical novelty. But Sacchi insists evolution will continue, because football, like all human endeavours, cannot remain static. The pyramid has been inverted many times; the inversion is ongoing.</p>
   </section>
-  <div class="react" data-slug="inverting-the-pyramid-the-history-of-football-tactics" data-api="http://127.0.0.1:8791" hidden><button type="button" class="react-btn"><span class="react-mark" aria-hidden="true">♥</span> <span class="react-label">Found this useful</span> <span class="react-n"></span></button></div><footer class="note"><p><strong>Get <em>Inverting the Pyramid: The History of Football Tactics</em> by Jonathan Wilson:</strong> <a href="https://www.amazon.com/s?k=Inverting%20the%20Pyramid%3A%20The%20History%20of%20Football%20Tactics%20Jonathan%20Wilson" rel="noopener nofollow">Amazon</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
+  <footer class="note"><p><strong>Get <em>Inverting the Pyramid: The History of Football Tactics</em> by Jonathan Wilson:</strong> <a href="https://www.amazon.com/s?k=Inverting%20the%20Pyramid%3A%20The%20History%20of%20Football%20Tactics%20Jonathan%20Wilson" rel="noopener nofollow">Amazon</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
   </article>
   </main>
   <script>(function(){
@@ -149,27 +149,6 @@
     if(cur&&byId[cur])byId[cur].classList.add('on');
   },{rootMargin:'-10% 0px -70% 0px'});
   document.querySelectorAll('section.part').forEach(function(s){io.observe(s);});
-})();</script>
-  <script>(function(){
-  var el=document.querySelector('.react'); if(!el) return;
-  var api=el.getAttribute('data-api'), slug=el.getAttribute('data-slug');
-  var btn=el.querySelector('.react-btn'), n=el.querySelector('.react-n');
-  var key='react:'+slug, done=false;
-  try{ done=localStorage.getItem(key)==='1'; }catch(e){}
-  function paint(c){ n.textContent=c>0?String(c):''; if(done){ btn.disabled=true; el.classList.add('done'); } }
-  fetch(api+'/counts?slugs='+encodeURIComponent(slug))
-    .then(function(r){ return r.ok?r.json():null; })
-    .then(function(d){ if(!d) return; el.hidden=false; paint((d.counts||{})[slug]||0); })
-    .catch(function(){});
-  btn.addEventListener('click',function(){
-    if(done) return;
-    done=true; btn.disabled=true; el.classList.add('done');
-    try{ localStorage.setItem(key,'1'); }catch(e){}
-    fetch(api+'/react',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({slug:slug})})
-      .then(function(r){ return r.ok?r.json():null; })
-      .then(function(d){ if(d&&typeof d.count==='number'){ paint(d.count); } })
-      .catch(function(){});
-  });
 })();</script>
 </body>
 </html>

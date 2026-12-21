@@ -127,7 +127,7 @@
     <p>In autumn 2024 Nour and Salman Abu Sitta compared 1945 RAF aerial images with the paths of Israeli armour entering Gaza. The researcher Samaneh noticed that the 2024 routes began in fields near kibbutzim Nirim and Nir Oz, exactly where al-Ma&#39;in&#39;s centre had stood in 1945. The paths led to a small military outpost, the home of Salman&#39;s uncle and the only structure left of the village, later a &#39;White House Gallery&#39;. The armour&#39;s route from al-Ma&#39;in to Khan Younis crosses space and time, linking the 1948 expulsion to the present genocide.</p>
 <p>Weizman argues that faint traces survive: close reading of the ground through memory, photographs and testimony can reveal what was erased, and these traces anchor return. A final update covers the October 2025 ceasefire. Israel withdrew behind a &#39;Yellow Line&#39; 2–4 km inside Gaza but held over half the territory, with outposts on the second sandstone ridge, continued killings, and bulldozers removing signs of habitation. Weizman warns that temporary ceasefire lines tend to harden into lethal sieges, as the Green Line once did, and that settlers hope to turn the outposts into settlements.</p>
   </section>
-  <div class="react" data-slug="ungrounding" data-api="http://127.0.0.1:8791" hidden><button type="button" class="react-btn"><span class="react-mark" aria-hidden="true">♥</span> <span class="react-label">Found this useful</span> <span class="react-n"></span></button></div><footer class="note"><p><strong>Get <em>Ungrounding</em> by Eyal Weizman:</strong> <a href="https://www.amazon.com/dp/0593835026" rel="noopener nofollow">Amazon</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
+  <footer class="note"><p><strong>Get <em>Ungrounding</em> by Eyal Weizman:</strong> <a href="https://www.amazon.com/dp/0593835026" rel="noopener nofollow">Amazon</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
   </article>
   </main>
   <script>(function(){
@@ -147,27 +147,6 @@
     if(cur&&byId[cur])byId[cur].classList.add('on');
   },{rootMargin:'-10% 0px -70% 0px'});
   document.querySelectorAll('section.part').forEach(function(s){io.observe(s);});
-})();</script>
-  <script>(function(){
-  var el=document.querySelector('.react'); if(!el) return;
-  var api=el.getAttribute('data-api'), slug=el.getAttribute('data-slug');
-  var btn=el.querySelector('.react-btn'), n=el.querySelector('.react-n');
-  var key='react:'+slug, done=false;
-  try{ done=localStorage.getItem(key)==='1'; }catch(e){}
-  function paint(c){ n.textContent=c>0?String(c):''; if(done){ btn.disabled=true; el.classList.add('done'); } }
-  fetch(api+'/counts?slugs='+encodeURIComponent(slug))
-    .then(function(r){ return r.ok?r.json():null; })
-    .then(function(d){ if(!d) return; el.hidden=false; paint((d.counts||{})[slug]||0); })
-    .catch(function(){});
-  btn.addEventListener('click',function(){
-    if(done) return;
-    done=true; btn.disabled=true; el.classList.add('done');
-    try{ localStorage.setItem(key,'1'); }catch(e){}
-    fetch(api+'/react',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({slug:slug})})
-      .then(function(r){ return r.ok?r.json():null; })
-      .then(function(d){ if(d&&typeof d.count==='number'){ paint(d.count); } })
-      .catch(function(){});
-  });
 })();</script>
 </body>
 </html>

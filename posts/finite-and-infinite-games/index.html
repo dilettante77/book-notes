@@ -95,7 +95,7 @@
     <h3>There is but one infinite game</h3>
     <p>Carse closes with a sentence of stark simplicity: there is but one infinite game. All the finite games humans play — careers, wars, religions, civilizations — float within a single, unbounded play that has no winner and no final scene. Infinite players are not serious actors in any particular story. They cannot be Christians or Buddhists or atheists in the deep sense, because all such identities are titles, pointing backward, closing possibility. They are, rather, joyful poets of a story that keeps originating what it cannot finish. The infinite game is not a utopia to be achieved or a philosophy to be adopted. It is the recognition — available in any moment, in any encounter — that the purpose of play is to keep the playing going, that every ending is a beginning, and that the only move that matters is the one that opens the game further for everyone.</p>
   </section>
-  <div class="react" data-slug="finite-and-infinite-games" data-api="http://127.0.0.1:8791" hidden><button type="button" class="react-btn"><span class="react-mark" aria-hidden="true">♥</span> <span class="react-label">Found this useful</span> <span class="react-n"></span></button></div><footer class="note"><p><strong>Get <em>Finite and Infinite Games</em> by James Carse:</strong> <a href="https://www.amazon.com/dp/1451657293" rel="noopener nofollow">Amazon</a> · <a href="https://www.simonandschuster.com/search?q=Finite%20and%20Infinite%20Games" rel="noopener nofollow">Simon &amp; Schuster</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
+  <footer class="note"><p><strong>Get <em>Finite and Infinite Games</em> by James Carse:</strong> <a href="https://www.amazon.com/dp/1451657293" rel="noopener nofollow">Amazon</a> · <a href="https://www.simonandschuster.com/search?q=Finite%20and%20Infinite%20Games" rel="noopener nofollow">Simon &amp; Schuster</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
   </article>
   </main>
   <script>(function(){
@@ -115,27 +115,6 @@
     if(cur&&byId[cur])byId[cur].classList.add('on');
   },{rootMargin:'-10% 0px -70% 0px'});
   document.querySelectorAll('section.part').forEach(function(s){io.observe(s);});
-})();</script>
-  <script>(function(){
-  var el=document.querySelector('.react'); if(!el) return;
-  var api=el.getAttribute('data-api'), slug=el.getAttribute('data-slug');
-  var btn=el.querySelector('.react-btn'), n=el.querySelector('.react-n');
-  var key='react:'+slug, done=false;
-  try{ done=localStorage.getItem(key)==='1'; }catch(e){}
-  function paint(c){ n.textContent=c>0?String(c):''; if(done){ btn.disabled=true; el.classList.add('done'); } }
-  fetch(api+'/counts?slugs='+encodeURIComponent(slug))
-    .then(function(r){ return r.ok?r.json():null; })
-    .then(function(d){ if(!d) return; el.hidden=false; paint((d.counts||{})[slug]||0); })
-    .catch(function(){});
-  btn.addEventListener('click',function(){
-    if(done) return;
-    done=true; btn.disabled=true; el.classList.add('done');
-    try{ localStorage.setItem(key,'1'); }catch(e){}
-    fetch(api+'/react',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({slug:slug})})
-      .then(function(r){ return r.ok?r.json():null; })
-      .then(function(d){ if(d&&typeof d.count==='number'){ paint(d.count); } })
-      .catch(function(){});
-  });
 })();</script>
 </body>
 </html>
