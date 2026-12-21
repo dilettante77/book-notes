@@ -6,13 +6,11 @@ One non-fiction book, summarized, most weeks.
 
 ## Thought of the week
 
-Written each morning, published on Mondays. [Every week](thoughts/) · [this week as a page](thoughts/2026-W52/)
+| |
+|---|
+| **21 December 2026**<br><br>Tara's numbered days and Chani's variation theory pull on the same nerve. A loop with no variation is a balancing feedback with nothing left to balance, so it has no information and nothing that could change it. Counting entries is her only variation, her one lever on a fixed system. Ungrounding is the same logic run in reverse: it erases the soil, and with it every stored variant of a society that might be needed when conditions change.<br><br>`variation` `systems` `memory`<br>**Books:** On the Calculation of Volume V, On the Calculation of Volume I, [Ungrounding](posts/ungrounding/)<br>**Drawn from** Measured Days (Numbered Entries), Chani’s variation theory, Ungrounding. |
 
-### 21 December 2026
-
-> Tara's numbered days and Chani's variation theory pull on the same nerve. A loop with no variation is a balancing feedback with nothing left to balance, so it has no information and nothing that could change it. Counting entries is her only variation, her one lever on a fixed system. Ungrounding is the same logic run in reverse: it erases the soil, and with it every stored variant of a society that might be needed when conditions change.
-
-`variation` `systems` `memory`<br>**Books:** On the Calculation of Volume V, On the Calculation of Volume I, [Ungrounding](posts/ungrounding/)<br>**Drawn from** Measured Days (Numbered Entries), Chani’s variation theory, Ungrounding.
+Written each morning, published on Mondays · [this week in full](thoughts/2026-W52/) · [every week](thoughts/)
 
 | | |
 |---|---|
