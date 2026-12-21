@@ -111,7 +111,7 @@
     <h3>The ethical precipice: emancipation versus enhancement</h3>
     <p>Scientists including Doudna and David Baltimore called for a moratorium on clinical germ-line editing, warning of a slippery slope from correcting devastating single-gene diseases to enhancing intelligence, height, or temperament. The critical distinction is between &#39;genetic emancipation&#39;—freeing individuals from hereditary illness—and &#39;genetic enhancement&#39;—redesigning human nature according to someone&#39;s vision of improvement. History&#39;s eugenics catastrophes arose precisely when that line was crossed. The manifesto the author proposes demands that interventions remain tethered to extraordinary suffering, highly penetrant genotypes, and non-coerced, fully informed choice—and that the diversity of the human genome be treated as a resource, not a defect to be corrected.</p>
   </section>
-  <footer class="note"><p><strong>Get <em>The Gene</em> by Siddhartha Mukherjee:</strong> <a href="https://www.amazon.com/dp/1476733538" rel="noopener nofollow">Amazon</a> · <a href="https://www.simonandschuster.com/search?q=The%20Gene" rel="noopener nofollow">Scribner</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
+  <div class="react" data-slug="the-gene" data-api="https://book-notes-reactions.dilettante77.workers.dev" hidden><button type="button" class="react-btn"><span class="react-mark" aria-hidden="true">♥</span> <span class="react-label">Found this useful</span> <span class="react-n"></span></button></div><footer class="note"><p><strong>Get <em>The Gene</em> by Siddhartha Mukherjee:</strong> <a href="https://www.amazon.com/dp/1476733538" rel="noopener nofollow">Amazon</a> · <a href="https://www.simonandschuster.com/search?q=The%20Gene" rel="noopener nofollow">Scribner</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
   </article>
   </main>
   <script>(function(){
@@ -131,6 +131,27 @@
     if(cur&&byId[cur])byId[cur].classList.add('on');
   },{rootMargin:'-10% 0px -70% 0px'});
   document.querySelectorAll('section.part').forEach(function(s){io.observe(s);});
+})();</script>
+  <script>(function(){
+  var el=document.querySelector('.react'); if(!el) return;
+  var api=el.getAttribute('data-api'), slug=el.getAttribute('data-slug');
+  var btn=el.querySelector('.react-btn'), n=el.querySelector('.react-n');
+  var key='react:'+slug, done=false;
+  try{ done=localStorage.getItem(key)==='1'; }catch(e){}
+  function paint(c){ n.textContent=c>0?String(c):''; if(done){ btn.disabled=true; el.classList.add('done'); } }
+  fetch(api+'/counts?slugs='+encodeURIComponent(slug))
+    .then(function(r){ return r.ok?r.json():null; })
+    .then(function(d){ if(!d) return; el.hidden=false; paint((d.counts||{})[slug]||0); })
+    .catch(function(){});
+  btn.addEventListener('click',function(){
+    if(done) return;
+    done=true; btn.disabled=true; el.classList.add('done');
+    try{ localStorage.setItem(key,'1'); }catch(e){}
+    fetch(api+'/react',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({slug:slug})})
+      .then(function(r){ return r.ok?r.json():null; })
+      .then(function(d){ if(d&&typeof d.count==='number'){ paint(d.count); } })
+      .catch(function(){});
+  });
 })();</script>
 </body>
 </html>

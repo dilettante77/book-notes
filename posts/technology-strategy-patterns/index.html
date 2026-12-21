@@ -107,7 +107,7 @@
     <h3>The full pattern system: 39 tools that compose</h3>
     <p>The book&#39;s 39 patterns — spanning analysis, world context, industry context, corporate context, departmental tools, and communication — are designed to work at three scales. Used individually, a pattern like the Technology Radar or SWOT analysis delivers standalone value. Used in clusters, a handful of patterns can address a medium-scope strategic problem such as evaluating a vendor acquisition. Used comprehensively, the full system produces a board-ready Strategy Deck or a fully substantiated Ask Deck. A patterns map shows how the tools cluster and flow into one another. The ultimate message is practical: architects and technology managers who master these patterns move from policing developers to shaping company direction — and are compensated and respected accordingly.</p>
   </section>
-  <footer class="note"><p><strong>Get <em>Technology Strategy Patterns</em> by Eben Hewitt:</strong> <a href="https://www.amazon.com/dp/1492040878" rel="noopener nofollow">Amazon</a> · <a href="https://www.oreilly.com/search/?q=Technology%20Strategy%20Patterns" rel="noopener nofollow">O&#39;Reilly Media</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
+  <div class="react" data-slug="technology-strategy-patterns" data-api="https://book-notes-reactions.dilettante77.workers.dev" hidden><button type="button" class="react-btn"><span class="react-mark" aria-hidden="true">♥</span> <span class="react-label">Found this useful</span> <span class="react-n"></span></button></div><footer class="note"><p><strong>Get <em>Technology Strategy Patterns</em> by Eben Hewitt:</strong> <a href="https://www.amazon.com/dp/1492040878" rel="noopener nofollow">Amazon</a> · <a href="https://www.oreilly.com/search/?q=Technology%20Strategy%20Patterns" rel="noopener nofollow">O&#39;Reilly Media</a></p><p class="disclaimer">An unofficial summary. Not affiliated with, endorsed by, or licensed by the author or publisher. It is one reader's notes on the book — not the book, and no substitute for reading it.</p><p><a href="../../">← All summaries</a> · <a href="../../feed.xml">RSS</a></p></footer>
   </article>
   </main>
   <script>(function(){
@@ -127,6 +127,27 @@
     if(cur&&byId[cur])byId[cur].classList.add('on');
   },{rootMargin:'-10% 0px -70% 0px'});
   document.querySelectorAll('section.part').forEach(function(s){io.observe(s);});
+})();</script>
+  <script>(function(){
+  var el=document.querySelector('.react'); if(!el) return;
+  var api=el.getAttribute('data-api'), slug=el.getAttribute('data-slug');
+  var btn=el.querySelector('.react-btn'), n=el.querySelector('.react-n');
+  var key='react:'+slug, done=false;
+  try{ done=localStorage.getItem(key)==='1'; }catch(e){}
+  function paint(c){ n.textContent=c>0?String(c):''; if(done){ btn.disabled=true; el.classList.add('done'); } }
+  fetch(api+'/counts?slugs='+encodeURIComponent(slug))
+    .then(function(r){ return r.ok?r.json():null; })
+    .then(function(d){ if(!d) return; el.hidden=false; paint((d.counts||{})[slug]||0); })
+    .catch(function(){});
+  btn.addEventListener('click',function(){
+    if(done) return;
+    done=true; btn.disabled=true; el.classList.add('done');
+    try{ localStorage.setItem(key,'1'); }catch(e){}
+    fetch(api+'/react',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({slug:slug})})
+      .then(function(r){ return r.ok?r.json():null; })
+      .then(function(d){ if(d&&typeof d.count==='number'){ paint(d.count); } })
+      .catch(function(){});
+  });
 })();</script>
 </body>
 </html>
