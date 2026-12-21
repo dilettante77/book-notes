@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Book Notes</title>
+    <link>https://dilettante77.github.io/book-notes/</link>
+    <description>One non-fiction book, summarized, most weeks.</description>
+    <language>en</language>
+    <atom:link href="https://dilettante77.github.io/book-notes/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Technology Strategy Patterns — Eben Hewitt</title>
+      <link>https://dilettante77.github.io/book-notes/posts/technology-strategy-patterns/</link>
+      <guid isPermaLink="true">https://dilettante77.github.io/book-notes/posts/technology-strategy-patterns/</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Most technologists speak code fluently but fumble in the boardroom — this book gives them the strategic vocabulary, frameworks, and communication patterns to win funding, shape company direction, and finally be heard by executives.</description>
+    </item>
+  </channel>
+</rss>
