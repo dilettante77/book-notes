@@ -2,10 +2,11 @@
 
 One non-fiction book, summarized, most weeks.
 
-**10 summaries** · [RSS](feed.xml)
+**11 summaries** · [RSS](feed.xml)
 
 | | |
 |---|---|
+| <img src="covers/the-undercover-economist-strikes-back.jpg" width="90" alt=""> | **[The Undercover Economist Strikes Back](posts/the-undercover-economist-strikes-back/)**<br>Tim Harford · 21 December 2026<br><br>Macroeconomics treats a whole economy as something that can seize up and be repaired, and the book shows how many instincts that serve us well as individuals mislead us when applied to nations. It also shows why the… |
 | <img src="covers/enshittification.jpg" width="90" alt=""> | **[Enshittification](posts/enshittification/)**<br>Cory Doctorow · 21 December 2026<br><br>The apps and services you rely on aren't getting worse by accident: Cory Doctorow argues that platforms decay in a predictable cycle, because the forces that once kept tech honest have been dismantled, and he lays out… |
 | <img src="covers/ungrounding.jpg" width="90" alt=""> | **[Ungrounding](posts/ungrounding/)**<br>Eyal Weizman · 21 December 2026<br><br>From the plough line of 1950 to the bulldozers of 2023–25, Eyal Weizman traces how Israel has tried to erase Palestinian life by destroying the very ground it stands on, from buildings down to the soil. |
 | <img src="covers/thinking-in-systems-a-primer.jpg" width="90" alt=""> | **[Thinking in Systems: A Primer](posts/thinking-in-systems-a-primer/)**<br>Donella H. Meadows · 21 December 2026<br><br>Systems, not villains or bad luck, produce most of the problems we keep failing to fix, and learning to see their structure shows where a small push can change a lot. |
