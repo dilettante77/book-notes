@@ -120,9 +120,9 @@ p{margin:0 0 1.15rem;text-wrap:pretty}
    flow copy carries the narrow screens and stands down on wide ones. */
 .react-flow{margin:3.5rem 0 0}
 /* The rail copy is held back until the reader reaches the end of the
-   summary, then fades in and flashes twice. The flash is the only thing on
-   the page that moves without being asked, so it is short, it happens once,
-   and it never runs for someone who has already clicked. */
+   summary, then fades in and flashes five times. The flash is the only thing
+   on the page that moves without being asked, so each pulse is short, it
+   happens once, and it never runs for someone who has already clicked. */
 .react-rail{margin:1.4rem 0 0;padding-top:1.25rem;border-top:1px solid var(--rule);
   opacity:0;transform:translateY(.35rem);transition:opacity .45s ease,transform .45s ease}
 .react-rail.in{opacity:1;transform:none}
@@ -130,7 +130,7 @@ p{margin:0 0 1.15rem;text-wrap:pretty}
   0%,100%{box-shadow:0 0 0 0 transparent;border-color:var(--rule);color:var(--muted)}
   50%{box-shadow:0 0 0 .3rem var(--accent-soft);border-color:var(--accent);color:var(--accent)}
 }
-.react-rail.flash .react-btn{animation:reactflash 1.1s ease-in-out .25s 2}
+.react-rail.flash .react-btn{animation:reactflash .95s ease-in-out .25s 5}
 @media(prefers-reduced-motion:reduce){
   .react-rail{transition:none}
   .react-rail.flash .react-btn{animation:none}
@@ -173,6 +173,20 @@ footer.note p{margin:0 0 .6rem}
 .deep .cite.faint{color:var(--faint);margin-top:.3rem}
 .deep .cite .k{color:var(--faint)}
 .deep .cite a{color:var(--accent)}
+
+/* Back to top. Fixed rather than in the rail, because the rail does not
+   exist on a phone, which is where a long scroll back hurts most. Hidden
+   until there is enough page behind the reader to make it worth offering. */
+#totop{position:fixed;right:1.25rem;bottom:1.25rem;z-index:5;width:2.6rem;height:2.6rem;
+  display:flex;align-items:center;justify-content:center;border-radius:50%;
+  border:1px solid var(--rule);background:var(--surface);color:var(--muted);
+  box-shadow:var(--shadow);cursor:pointer;font:400 1.1rem/1 var(--sans);
+  opacity:0;transform:translateY(.4rem);transition:opacity .25s ease,transform .25s ease,color .15s,border-color .15s}
+#totop.in{opacity:1;transform:none}
+#totop:hover{color:var(--accent);border-color:var(--accent)}
+#totop:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){#totop{transition:none}}
+@media print{#totop{display:none}}
 
 /* ---------- thoughts ---------- */
 /* The thought is the page's reason to exist, so it gets the serif and the size;

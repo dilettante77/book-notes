@@ -25,6 +25,7 @@
 <body>
   <div id="bar"></div>
   <nav class="mast"><a class="wordmark" href="../../">← Book Notes</a><a class="rss" href="../../feed.xml">RSS</a></nav>
+  <button type="button" id="totop" aria-label="Back to top" title="Back to top" hidden>↑</button>
   <main class="post">
     <aside class="rail">
     <img src="../../covers/the-gene.jpg" alt="Cover of The Gene">
@@ -120,6 +121,26 @@
   function prog(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;
     bar.style.width=(m>0?(h.scrollTop||document.body.scrollTop)/m*100:0)+'%';}
   addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
+
+  var top=document.getElementById('totop');
+  if(top){
+    var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+    var topShown=false;
+    function topSpy(){
+      var want=(scrollY||document.documentElement.scrollTop)>innerHeight*1.5;
+      if(want===topShown)return;
+      topShown=want;
+      if(want){top.hidden=false;requestAnimationFrame(function(){top.classList.add('in');});}
+      else{top.classList.remove('in');setTimeout(function(){if(!topShown)top.hidden=true;},250);}
+    }
+    addEventListener('scroll',topSpy,{passive:true});topSpy();
+    top.addEventListener('click',function(){
+      scrollTo(reduce?{top:0}:{top:0,behavior:'smooth'});
+      // Focus the masthead link so a keyboard reader lands at the top too,
+      // not back where the button was.
+      var w=document.querySelector('.mast .wordmark');if(w)w.focus({preventScroll:true});
+    });
+  }
 
   var links=[].slice.call(document.querySelectorAll('.toc a'));
   var parts=[].slice.call(document.querySelectorAll('section.part'));
