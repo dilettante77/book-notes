@@ -2,10 +2,11 @@
 
 One non-fiction book, summarized, most weeks.
 
-**7 summaries** · [RSS](feed.xml)
+**8 summaries** · [RSS](feed.xml)
 
 | | |
 |---|---|
+| <img src="covers/thinking-in-systems-a-primer.jpg" width="90" alt=""> | **[Thinking in Systems: A Primer](posts/thinking-in-systems-a-primer/)**<br>Donella H. Meadows \[Donella H. Meadows\] · 21 December 2026<br><br>Many problems we blame on bad actors or bad luck are really produced by the way a system is built. Once you can read that structure, you can tell where a modest intervention will matter and where effort will be wasted. |
 | <img src="covers/inverting-the-pyramid-the-history-of-football-tactics.jpg" width="90" alt=""> | **[Inverting the Pyramid: The History of Football Tactics](posts/inverting-the-pyramid-the-history-of-football-tactics/)**<br>Jonathan Wilson · 21 December 2026<br><br>Football's shape on the pitch has been repeatedly torn up and rebuilt by coaches responding to new laws, painful losses, or their own unorthodox ideas. Wilson's history reads the game as an ongoing argument over how to… |
 | <img src="covers/finite-and-infinite-games.jpg" width="90" alt=""> | **[Finite and Infinite Games](posts/finite-and-infinite-games/)**<br>James Carse · 21 December 2026<br><br>Carse argues that nearly everything people do can be sorted into two kinds of play: the kind aimed at a final victory and the kind aimed at never having to stop. Seeing which one you are in at any moment changes how you… |
 | <img src="covers/chip-war-the-fight-for-the-worlds-most-critical-technology.jpg" width="90" alt=""> | **[Chip War: The Fight for the World's Most Critical Technology](posts/chip-war-the-fight-for-the-worlds-most-critical-technology/)**<br>Chris Miller · 21 December 2026<br><br>Silicon chips, each smaller than a fingernail, now shape who prospers economically, who prevails militarily, and who leads in artificial intelligence. That makes them one of the most fiercely contested objects in world… |
