@@ -129,9 +129,8 @@ footer.note p{margin:0 0 .6rem}
   margin:1.4rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
 .todays .count a{color:var(--accent)}
 
-/* The week's reflection: bigger than a daily thought, because it is meant to
-   be returned to. The question is the part a reader carries, so it is set
-   apart rather than tucked in with the citations. */
+/* The week's reflection. The question is the part a reader carries, so it is
+   set apart rather than tucked in with the citations. */
 .deep .say{font:400 clamp(1.18rem,2.5vw,1.45rem)/1.6 var(--serif);color:var(--fg)}
 .deep .say p{margin:0 0 1rem}
 .deep .say p:last-child{margin-bottom:0}
