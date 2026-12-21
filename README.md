@@ -2,10 +2,11 @@
 
 One non-fiction book, summarized, most weeks.
 
-**9 summaries** · [RSS](feed.xml)
+**10 summaries** · [RSS](feed.xml)
 
 | | |
 |---|---|
+| <img src="covers/enshittification.jpg" width="90" alt=""> | **[Enshittification](posts/enshittification/)**<br>Cory Doctorow · 21 December 2026<br><br>Doctorow argues that the steady decline of the apps and services we depend on is the predictable result of dismantled safeguards, not an accident. He also sets out a plan for restoring those safeguards and building a… |
 |  | **[Ungrounding](posts/ungrounding/)**<br>Eyal Weizman · 21 December 2026<br><br>Eyal Weizman argues that the destruction of Gaza is not only a matter of killing people but of annihilating the ground they live on, and he follows that logic from a ploughed ditch in 1950 to the bulldozed landscape of… |
 | <img src="covers/thinking-in-systems-a-primer.jpg" width="90" alt=""> | **[Thinking in Systems: A Primer](posts/thinking-in-systems-a-primer/)**<br>Donella H. Meadows · 21 December 2026<br><br>Many problems we blame on bad actors or bad luck are really produced by the way a system is built. Once you can read that structure, you can tell where a modest intervention will matter and where effort will be wasted. |
 | <img src="covers/inverting-the-pyramid-the-history-of-football-tactics.jpg" width="90" alt=""> | **[Inverting the Pyramid: The History of Football Tactics](posts/inverting-the-pyramid-the-history-of-football-tactics/)**<br>Jonathan Wilson · 21 December 2026<br><br>Football's shape on the pitch has been repeatedly torn up and rebuilt by coaches responding to new laws, painful losses, or their own unorthodox ideas. Wilson's history reads the game as an ongoing argument over how to… |
