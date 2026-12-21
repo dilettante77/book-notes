@@ -24,9 +24,12 @@ a:hover{text-decoration-color:var(--accent)}
   display:grid;gap:0 4rem;grid-template-columns:minmax(0,1fr);align-items:start}
 @media(min-width:62rem){.post{grid-template-columns:17rem minmax(0,1fr);padding-top:4rem}}
 
-.rail{font-family:var(--sans)}
-@media(min-width:62rem){.rail{position:sticky;top:2.5rem;max-height:calc(100vh - 5rem);overflow-y:auto;
-  padding-right:.5rem;scrollbar-width:thin}}
+/* The rail is desktop-only: below the breakpoint its cover, metadata and
+   contents list are carried by .m-head and details.m-toc instead, and leaving
+   both in the flow would show every one of them twice. */
+.rail{display:none;font-family:var(--sans)}
+@media(min-width:62rem){.rail{display:block;position:sticky;top:2.5rem;max-height:calc(100vh - 5rem);
+  overflow-y:auto;padding-right:.5rem;scrollbar-width:thin}}
 .rail img{width:9.5rem;border-radius:4px;box-shadow:var(--shadow);display:block;margin:0 0 1.25rem}
 .rail .label{font:600 .7rem/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);
   margin:0 0 .6rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
@@ -42,8 +45,9 @@ a:hover{text-decoration-color:var(--accent)}
 .rail nav.back a{display:inline-block;margin-right:1rem;color:var(--muted)}
 
 /* mobile rail: cover + a collapsed contents list */
-.m-head{display:flex;gap:1.25rem;align-items:flex-start;margin:2.5rem 0 0}
-.m-head img{width:6.5rem;flex:none;border-radius:4px;box-shadow:var(--shadow)}
+.m-head{display:flex;gap:1.25rem;align-items:flex-start;margin:2.5rem 0 1.5rem}
+.m-head img{width:7rem;flex:none;border-radius:4px;box-shadow:var(--shadow)}
+.m-head .eyebrow{line-height:1.9;margin:0}
 @media(min-width:62rem){.m-head{display:none}}
 details.m-toc{margin:1.5rem 0 0;font-family:var(--sans);font-size:.9rem;
   border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
@@ -82,7 +86,13 @@ section.part>h2 .n{font:600 .78rem/1 var(--sans);color:var(--accent);flex:none;
   padding:.35rem .5rem;border:1px solid var(--accent);border-radius:4px;letter-spacing:.04em}
 h3{font:600 1.08rem/1.4 var(--sans);margin:2.25rem 0 .5rem;letter-spacing:-.005em}
 p{margin:0 0 1.15rem;text-wrap:pretty}
-article>p,section.part p{hyphens:auto}
+/* The rail scrolls when the contents list is long. A full-width scrollbar beside
+   the prose is a distraction, so it is thinned rather than hidden — hiding it
+   entirely would leave no sign that there is more of the list below. */
+.rail::-webkit-scrollbar{width:4px}
+.rail::-webkit-scrollbar-track{background:transparent}
+.rail::-webkit-scrollbar-thumb{background:var(--rule);border-radius:2px}
+.rail:hover::-webkit-scrollbar-thumb{background:var(--faint)}
 
 footer.note{margin:4rem 0 0;padding:1.5rem 0 0;border-top:1px solid var(--rule);
   font:.9rem/1.6 var(--sans);color:var(--muted)}
