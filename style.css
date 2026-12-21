@@ -20,6 +20,7 @@
    beside the count — never floating, because a fixed corner is already taken
    by Back to top. Hidden until the script confirms it can act: a dead switch
    is worse than none. */
+.mastend{display:inline-flex;align-items:baseline;gap:1rem}
 .themer{font:500 .78rem/1 var(--sans);color:var(--muted);background:none;border:0;
   padding:.2rem .1rem;cursor:pointer;letter-spacing:.02em}
 .themer:hover{color:var(--accent)}
