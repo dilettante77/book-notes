@@ -4,9 +4,9 @@ One non-fiction book, summarized, most weeks.
 
 **11 summaries** · [RSS](feed.xml)
 
-## A thought a day
+## Thought of the week
 
-One reflection each morning, drawn across the library. [Every week](thoughts/) · [this week as a page](thoughts/2026-W52/)
+Written each morning, published on Mondays. [Every week](thoughts/) · [this week as a page](thoughts/2026-W52/)
 
 ### 21 December 2026
 
