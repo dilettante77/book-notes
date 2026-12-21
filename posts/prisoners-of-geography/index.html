@@ -196,6 +196,21 @@
   function revealFlow(){
     els.forEach(function(el){if(el!==rail)el.hidden=false;});
   }
+  // The rail scrolls inside itself and the button sits below the contents,
+  // so on a long list it is revealed out of sight — flashing where nobody
+  // can see it. Bring it into the rail's own view first.
+  var railBox=document.querySelector('.rail');
+  function bringIntoView(el){
+    if(!railBox||railBox.scrollHeight<=railBox.clientHeight)return;
+    var r=railBox.getBoundingClientRect(),b=el.getBoundingClientRect();
+    var d=0;
+    if(b.bottom>r.bottom-8)d=b.bottom-(r.bottom-8);
+    else if(b.top<r.top+8)d=-(r.top+8-b.top);
+    if(!d)return;
+    if(railBox.scrollTo)railBox.scrollTo({top:railBox.scrollTop+d,behavior:'smooth'});
+    else railBox.scrollTop+=d;
+  }
+
   function revealRail(){
     if(!rail||shown||!ready)return;
     shown=true;
@@ -205,6 +220,7 @@
     // animation at all.
     requestAnimationFrame(function(){requestAnimationFrame(function(){
       rail.classList.add('in');
+      bringIntoView(rail);
       if(!done)rail.classList.add('flash');
     });});
   }
