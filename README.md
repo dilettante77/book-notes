@@ -6,7 +6,7 @@ One non-fiction book, summarized, most weeks.
 
 | | |
 |---|---|
-| <img src="covers/the-undercover-economist-strikes-back.jpg" width="90" alt=""> | **[The Undercover Economist Strikes Back](posts/the-undercover-economist-strikes-back/)**<br>Tim Harford · 21 December 2026<br><br>Macroeconomics treats a whole economy as something that can seize up and be repaired, and the book shows how many instincts that serve us well as individuals mislead us when applied to nations. It also shows why the… |
+| <img src="covers/the-undercover-economist-strikes-back.jpg" width="90" alt=""> | **[The Undercover Economist Strikes Back](posts/the-undercover-economist-strikes-back/)**<br>Tim Harford · 21 December 2026<br><br>When a New Zealand electrician-turned-prisoner-of-war built a water-powered computer to model the entire British economy, he accidentally launched the modern science of macroeconomics — and its most enduring… |
 | <img src="covers/enshittification.jpg" width="90" alt=""> | **[Enshittification](posts/enshittification/)**<br>Cory Doctorow · 21 December 2026<br><br>The apps and services you rely on aren't getting worse by accident: Cory Doctorow argues that platforms decay in a predictable cycle, because the forces that once kept tech honest have been dismantled, and he lays out… |
 | <img src="covers/ungrounding.jpg" width="90" alt=""> | **[Ungrounding](posts/ungrounding/)**<br>Eyal Weizman · 21 December 2026<br><br>From the plough line of 1950 to the bulldozers of 2023–25, Eyal Weizman traces how Israel has tried to erase Palestinian life by destroying the very ground it stands on, from buildings down to the soil. |
 | <img src="covers/thinking-in-systems-a-primer.jpg" width="90" alt=""> | **[Thinking in Systems: A Primer](posts/thinking-in-systems-a-primer/)**<br>Donella H. Meadows · 21 December 2026<br><br>Systems, not villains or bad luck, produce most of the problems we keep failing to fix, and learning to see their structure shows where a small push can change a lot. |
@@ -17,6 +17,16 @@ One non-fiction book, summarized, most weeks.
 | <img src="covers/prisoners-of-geography.jpg" width="90" alt=""> | **[Prisoners of Geography](posts/prisoners-of-geography/)**<br>Tim Marshall · 21 December 2026<br><br>The mountains, rivers, and plains beneath our feet have quietly dictated the rise and fall of empires, the outbreak of wars, and the fate of billions — and they still do. |
 | <img src="covers/the-gene.jpg" width="90" alt=""> | **[The Gene](posts/the-gene/)**<br>Siddhartha Mukherjee · 21 December 2026<br><br>From Mendel's pea plants to CRISPR-edited embryos, the gene's story is humanity's most consequential scientific journey—one that reshapes how we understand identity, disease, and the future of our species. |
 | <img src="covers/technology-strategy-patterns.jpg" width="90" alt=""> | **[Technology Strategy Patterns](posts/technology-strategy-patterns/)**<br>Eben Hewitt · 21 December 2026<br><br>Most technologists speak code fluently but fumble in the boardroom — this book gives them the strategic vocabulary, frameworks, and communication patterns to win funding, shape company direction, and finally be heard by… |
+
+## A thought a day
+
+One reflection each morning, drawn across the library. [Every week](thoughts/) · [this week as a page](thoughts/2026-W52/)
+
+### 21 December 2026
+
+> Tara's numbered days and Chani's variation theory pull on the same nerve. A loop with no variation is a balancing feedback with nothing left to balance, so it has no information and nothing that could change it. Counting entries is her only variation, her one lever on a fixed system. Ungrounding is the same logic run in reverse: it erases the soil, and with it every stored variant of a society that might be needed when conditions change.
+
+`variation` `systems` `memory`<br>**Books:** On the Calculation of Volume V, On the Calculation of Volume I, [Ungrounding](posts/ungrounding/)<br>**Drawn from** Measured Days (Numbered Entries), Chani’s variation theory, Ungrounding.
 
 ---
 
