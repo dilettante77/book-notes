@@ -3,11 +3,28 @@
   --rule:#e6e2db; --accent:#8a4b2f; --accent-soft:#f0e6df; --shadow:0 1px 2px rgba(28,27,25,.05),0 8px 24px -12px rgba(28,27,25,.18);
   --serif:Charter,"Iowan Old Style","Source Serif Pro",Georgia,"Times New Roman",serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
 }
-@media(prefers-color-scheme:dark){:root{
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#141416; --surface:#1b1b1e; --fg:#e9e7e2; --muted:#9c988f; --faint:#78746d;
   --rule:#2d2d32; --accent:#e0a877; --accent-soft:#2a2420; --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 28px -14px rgba(0,0,0,.7);
+  color-scheme:dark;
 }}
+:root[data-theme="dark"]{
+  --bg:#141416; --surface:#1b1b1e; --fg:#e9e7e2; --muted:#9c988f; --faint:#78746d;
+  --rule:#2d2d32; --accent:#e0a877; --accent-soft:#2a2420; --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 28px -14px rgba(0,0,0,.7);
+  color-scheme:dark;
+}
+
+/* The theme control. Sits in the masthead beside RSS, and in the index hero
+   beside the count — never floating, because a fixed corner is already taken
+   by Back to top. Hidden until the script confirms it can act: a dead switch
+   is worse than none. */
+.themer{font:500 .78rem/1 var(--sans);color:var(--muted);background:none;border:0;
+  padding:.2rem .1rem;cursor:pointer;letter-spacing:.02em}
+.themer:hover{color:var(--accent)}
+.themer:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+.themer[hidden]{display:none}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:2rem}
 body{margin:0;background:var(--bg);color:var(--fg);font:400 18px/1.7 var(--serif);

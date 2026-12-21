@@ -7,10 +7,42 @@
   <meta name="description" content="The apps and services you rely on aren&#39;t getting worse by accident: Cory Doctorow argues that platforms decay in a predictable cycle, because the forces that once kept tech honest have been…">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://dilettante77.github.io/book-notes/posts/enshittification/">
-  <link rel="stylesheet" href="../../style.css?v=of3c4t">
+  <link rel="stylesheet" href="../../style.css?v=149wgze">
+  <script>(function(){
+  var K='theme',order=['system','light','dark'];
+  function get(){try{var v=localStorage.getItem(K);return order.indexOf(v)>-1?v:'system';}catch(e){return 'system';}}
+  function apply(t){
+    var r=document.documentElement;
+    if(t==='system')r.removeAttribute('data-theme');else r.setAttribute('data-theme',t);
+    var m=document.querySelector('meta[name="theme-color"]:not([media])');
+    var dark=t==='dark'||(t==='system'&&matchMedia('(prefers-color-scheme:dark)').matches);
+    if(m)m.setAttribute('content',dark?'#141416':'#faf9f7');
+  }
+  apply(get());
+  document.addEventListener('DOMContentLoaded',function(){
+    var b=document.querySelector('.themer');
+    if(!b)return;
+    function label(){
+      var t=get();
+      b.textContent=t==='system'?'Auto':(t==='light'?'Light':'Dark');
+      b.setAttribute('aria-label','Theme: '+b.textContent+'. Click to change.');
+    }
+    b.hidden=false;label();
+    b.addEventListener('click',function(){
+      var next=order[(order.indexOf(get())+1)%order.length];
+      try{localStorage.setItem(K,next);}catch(e){}
+      apply(next);label();
+    });
+    // Follow the OS live while on Auto.
+    var mq=matchMedia('(prefers-color-scheme:dark)');
+    var onChange=function(){if(get()==='system')apply('system');};
+    if(mq.addEventListener)mq.addEventListener('change',onChange);
+  });
+})();</script>
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+  <meta name="theme-color" content="#faf9f7">
   <meta name="theme-color" media="(prefers-color-scheme:light)" content="#faf9f7">
   <meta name="theme-color" media="(prefers-color-scheme:dark)" content="#141416">
   <link rel="alternate" type="application/rss+xml" title="Book Notes" href="../../feed.xml">
@@ -24,7 +56,7 @@
 </head>
 <body>
   <div id="bar"></div>
-  <nav class="mast"><a class="wordmark" href="../../">← Book Notes</a><a class="rss" href="../../feed.xml">RSS</a></nav>
+  <nav class="mast"><a class="wordmark" href="../../">← Book Notes</a><a class="rss" href="../../feed.xml">RSS</a> <button type="button" class="themer" hidden>Theme</button></nav>
   <button type="button" id="totop" aria-label="Back to top" title="Back to top" hidden>↑</button>
   <main class="post">
     <aside class="rail">
