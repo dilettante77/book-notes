@@ -1,4 +1,4 @@
-# Book Notes
+# Deepreader - Book Notes
 
 One non-fiction book, summarized, most weeks.
 
