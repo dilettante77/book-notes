@@ -46,6 +46,10 @@
     if(mq.addEventListener)mq.addEventListener('change',onChange);
   });
 })();</script>
+  <script>(function(){try{
+  fetch("https://book-notes-reactions.dilettante77.workers.dev/hit",{method:'POST',headers:{'content-type':'application/json'},
+    body:"{\"site\":\"book-notes\"}",keepalive:true}).catch(function(){});
+}catch(e){}})();</script>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
