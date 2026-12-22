@@ -23,9 +23,9 @@
 .mastend{display:inline-flex;align-items:baseline;gap:1rem}
 /* The home bar has nothing on its left, so it right-aligns rather than
    spreading a lone control across the page. */
-.mast.home{justify-content:flex-end;padding-bottom:0}
-.themer{font:500 .78rem/1 var(--sans);color:var(--muted);background:none;border:0;
-  padding:.2rem .1rem;cursor:pointer;letter-spacing:.02em}
+.mast.home{justify-content:flex-end;padding:1.4rem 1.5rem 0}
+.themer{font:400 1rem/1 var(--sans);color:var(--faint);background:none;border:0;
+  padding:.15rem .25rem;cursor:pointer;line-height:1}
 .themer:hover{color:var(--accent)}
 .themer:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
 .themer[hidden]{display:none}

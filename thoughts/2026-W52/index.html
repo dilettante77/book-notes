@@ -7,7 +7,7 @@
   <meta name="description" content="Exit shows up on both sides of this week&#39;s reading. Doctorow treats the cost of leaving as the thing that lets platforms rot. Because no one can go unless everyone goes, the collective action problem…">
   <meta name="color-scheme" content="light dark">
   <link rel="canonical" href="https://dilettante77.github.io/book-notes/thoughts/2026-W52/">
-  <link rel="stylesheet" href="../../style.css?v=1b0mq1x">
+  <link rel="stylesheet" href="../../style.css?v=vchrf9">
   <script>(function(){
   var K='theme',order=['system','light','dark'];
   function get(){try{var v=localStorage.getItem(K);return order.indexOf(v)>-1?v:'system';}catch(e){return 'system';}}
@@ -22,10 +22,17 @@
   document.addEventListener('DOMContentLoaded',function(){
     var b=document.querySelector('.themer');
     if(!b)return;
+    // A symbol, not a word: it sits beside RSS in a masthead where a word
+    // reads as another link. The names stay in aria-label and title, so the
+    // control is still self-describing to a screen reader and on hover.
+    var SYM={system:'◐',light:'☀',dark:'☾'};
+    var NAME={system:'Auto',light:'Light',dark:'Dark'};
     function label(){
       var t=get();
-      b.textContent=t==='system'?'Auto':(t==='light'?'Light':'Dark');
-      b.setAttribute('aria-label','Theme: '+b.textContent+'. Click to change.');
+      b.textContent=SYM[t];
+      var next=order[(order.indexOf(t)+1)%order.length];
+      b.title='Theme: '+NAME[t]+'. Switch to '+NAME[next]+'.';
+      b.setAttribute('aria-label',b.title);
     }
     b.hidden=false;label();
     b.addEventListener('click',function(){
