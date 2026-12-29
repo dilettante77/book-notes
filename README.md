@@ -2,7 +2,7 @@
 
 One non-fiction book, summarized, most weeks.
 
-**12 summaries** · [RSS](feed.xml)
+**13 summaries** · [RSS](feed.xml)
 
 ## Thought of the week
 
@@ -14,6 +14,7 @@ One reflection a week, written and published on Monday · [this week in full](th
 
 | | |
 |---|---|
+| <img src="covers/the-coming-wave.jpg" width="90" alt=""> | **[The Coming Wave](posts/the-coming-wave/)**<br>Mustafa Suleyman and Michael Bhaskar · 29 December 2026<br><br>Suleyman argues that advances in artificial intelligence and synthetic biology are arriving together, faster than anyone can steer them, and that the real question is which kind of danger we are willing to accept. His… |
 | <img src="covers/team-topologies-organizing-business-and-technology-teams-for-fast-flow.jpg" width="90" alt=""> | **[Team Topologies: Organizing Business and Technology Teams for Fast Flow](posts/team-topologies-organizing-business-and-technology-teams-for-fast-flow/)**<br>Matthew Skelton · 21 December 2026<br><br>Most software delivery problems are actually organizational problems in disguise—and the solution lies in deliberately designing your teams the way you design your systems. |
 | <img src="covers/the-undercover-economist-strikes-back.jpg" width="90" alt=""> | **[The Undercover Economist Strikes Back](posts/the-undercover-economist-strikes-back/)**<br>Tim Harford · 21 December 2026<br><br>When a New Zealand electrician-turned-prisoner-of-war built a water-powered computer to model the entire British economy, he accidentally launched the modern science of macroeconomics — and its most enduring… |
 | <img src="covers/enshittification.jpg" width="90" alt=""> | **[Enshittification](posts/enshittification/)**<br>Cory Doctorow · 21 December 2026<br><br>The apps and services you rely on aren't getting worse by accident: Cory Doctorow argues that platforms decay in a predictable cycle, because the forces that once kept tech honest have been dismantled, and he lays out… |
